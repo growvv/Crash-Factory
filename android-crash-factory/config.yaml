@@ -1,0 +1,84 @@
+# Multi-Agent Android Crash Benchmark Construction - Configuration
+
+system:
+  name: "Android Crash Factory"
+  version: "0.1"
+  environment: "development"
+
+paths:
+  android_tasks_dir: "./android_tasks"     # Where individual task working directories are created
+  logs_dir: "./logs"                       # Global orchestrator logs directory
+
+# Orchestrator Settings
+orchestrator:
+  max_concurrent_tasks: 4                  # How many candidate crash tasks processed simultaneously
+  max_retries: 3                           # Max retry attempts per phase
+  max_feedback_depth: 3                    # Max feedback recursion depth to prevent infinite loops
+
+# Agent Configuration
+agents:
+  prompts:
+    miner: "miner.md"
+    generator: "generator.md"
+    builder: "builder.md"
+    repro: "repro.md"
+    curator: "curator.md"
+    checker: "checker.md"
+
+  # Agent resource limits - prevents system overload
+  limits:
+    miner: 3
+    generator: 3
+    builder: 4                             # Limited due to Gradle/Docker resource usage
+    repro: 3                               # Limited by local emulator slots
+    curator: 5
+    checker: 5
+
+  # Agent timeouts (seconds)
+  timeouts:
+    miner: 3600
+    generator: 1200
+    builder: 2400                          # Gradle builds can be slow, incl. fix-retry loop
+    repro: 3600                            # Emulator iteration loop, multiple rounds
+    curator: 900
+    checker: 1800
+
+# Local emulator settings (fast iteration layer)
+emulator:
+  avd_name: "crash_factory_avd"
+  api_level: 33
+  arch: "x86_64"
+  boot_timeout_seconds: 300
+  max_concurrent_emulators: 4
+  headless: true
+
+# Device Farm settings (final differential + stability confirmation layer)
+device_farm:
+  backend: "stub"                          # "stub" | "firebase_test_lab" | "aws_device_farm"
+  stability_runs: 3                        # N consecutive runs required each side (buggy/fixed)
+  max_concurrent_jobs: 2                   # Respect provider quota
+  poll_interval_seconds: 20
+  job_timeout_seconds: 1800
+
+# Docker Configuration (local build + emulator host)
+docker:
+  max_memory_per_container: "8G"
+  max_cpu_per_container: 4
+  cleanup_interval: 3600
+
+# Logging Settings
+logging:
+  level: "INFO"
+  verbose_claude_code: false
+  save_conversations: true
+
+# Model Configuration
+models:
+  default: "claude-sonnet-4-5-20250929"
+  agent_models:
+    miner: "claude-sonnet-4-5-20250929"
+    generator: "claude-sonnet-4-5-20250929"
+    builder: "claude-sonnet-4-5-20250929"
+    repro: "claude-sonnet-4-5-20250929"
+    curator: "claude-sonnet-4-5-20250929"
+    checker: "claude-sonnet-4-5-20250929"

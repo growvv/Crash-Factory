@@ -1,0 +1,2 @@
+[Info]App install path:E:\CodeE\vibe51\home\harmony_crash_work_batch3\dataset\harmshelf-library-switch-stale-authors-series\buggy.hap msg:install bundle successfully. 
+AppMod finish

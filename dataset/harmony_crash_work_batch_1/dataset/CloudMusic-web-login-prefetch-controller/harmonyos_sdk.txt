@@ -1,0 +1,21 @@
+Device validation:
+- Emulator name: CodexBatch2API20
+- Serial: 127.0.0.1:5555
+- HarmonyOS build: emulator 6.0.0.48(SP1DEVC00E47R4P11)
+- API version: 20
+- ABI: x86_64
+- System image: E:\HarmonyRuntime\LocalAppData\Huawei\Sdk\system-image\HarmonyOS-6.0.0\phone_all_x86
+
+HAP metadata:
+- Buggy HAP: CloudMusic v1.3.8.1, bundle cc.chenlvin.cloudmusic, EntryAbility
+- Fixed HAP: CloudMusic v1.4.0, bundle cc.chenlvin.cloudmusic, EntryAbility
+- compileSdkVersion: 5.0.3.135
+- compatible API: 15
+- target API: 15
+- apiReleaseType: Release
+- deviceTypes: phone, tablet, 2in1
+
+Tooling:
+- hdc target used for validation: 127.0.0.1:5555 only
+- Trigger automation: hdc shell aa and hdc shell uitest
+- Host mock endpoint: http://127.0.0.1:18084 mapped from emulator as http://10.0.2.2:18084

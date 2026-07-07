@@ -1,0 +1,15 @@
+Device validation:
+- Emulator name: CodexBatch2API20
+- Serial: 127.0.0.1:5555
+- HarmonyOS build: emulator 6.0.0.48(SP1DEVC00E47R4P11)
+- API version: 20
+- ABI: x86_64
+- System image: E:\HarmonyRuntime\LocalAppData\Huawei\Sdk\system-image\HarmonyOS-6.0.0\phone_all_x86
+
+Build environment:
+- DevEco Studio: D:\Huawei\DevEco Studio
+- DevEco Studio SDK default: D:\Huawei\DevEco Studio\sdk\default, HarmonyOS 6.0.0 / API 20 / version 6.0.0.47
+- Command-line tools: D:\Huawei\command-line-tools
+- Emulator/image storage: E:\HarmonyRuntime
+- Project compatible SDK: 5.0.0(12) in build-profile.json5
+- HAP artifacts: hvigor unsigned default outputs, installed and validated with hdc on API 20 emulator

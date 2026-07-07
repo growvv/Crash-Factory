@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  # Development container - runs the Android Crash Factory orchestrator,
+  # Gradle builds, and the local headless emulator (fast-iteration tier).
+  android-crash-factory:
+    build:
+      context: .
+      args:
+        http_proxy: ${http_proxy:-}
+        https_proxy: ${https_proxy:-}
+    image: android-crash-factory-dev:latest
+    container_name: android-crash-factory-dev
+    hostname: android-crash-factory-dev
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
+
+    working_dir: /workspace
+    volumes:
+      - ../:/workspace
+    environment:
+      - LANG=C.UTF-8
+      - LC_ALL=C.UTF-8
+      - TZ=UTC
+      - http_proxy=${http_proxy:-}
+      - https_proxy=${https_proxy:-}
+
+    # The AVD needs /dev/kvm for hardware-accelerated emulation. Without KVM
+    # access, `emulator` falls back to software rendering, which is slow
+    # enough to make the Repro agent's local iteration loop impractical.
+    devices:
+      - /dev/kvm
+    cap_add:
+      - SYS_PTRACE
+    security_opt:
+      - seccomp:unconfined

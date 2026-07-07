@@ -1,0 +1,19 @@
+Runtime validation:
+- Emulator: CodexBatch2API20
+- Serial: 127.0.0.1:5555
+- HarmonyOS: 6.0.0.48(SP1DEVC00E47R4P11)
+- API: 20
+- ABI: x86_64
+
+Build environment:
+- DevEco Studio SDK: D:\Huawei\DevEco Studio\sdk
+- OpenHarmony SDK: D:\Huawei\DevEco Studio\sdk\default\openharmony
+- hvigor: D:\Huawei\DevEco Studio\tools\hvigor\bin\hvigorw.bat
+- Build command: hvigorw.bat --no-daemon assembleHap -p product=default
+
+Build-only compatibility patches:
+- build-profile.json5 targetSdkVersion and compatibleSdkVersion normalized to 6.0.0(20)
+- hvigor modelVersion normalized to 6.0.0
+- BusinessError annotations normalized to BusinessError<number>
+- incompatible AVPlayer error listener removed for API20 build compatibility
+- upstream private signing material was unavailable; unsigned PackageHap artifacts were install-tested

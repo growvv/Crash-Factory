@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "WebSearch",
+      "WebFetch(domain:arxiv.org)",
+      "WebFetch(domain:moogician.github.io)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:dl.acm.org)",
+      "Bash(python3 *)",
+      "Bash(tmux --version)",
+      "Bash(tmux new-session *)",
+      "Bash(tmux list-sessions *)",
+      "Bash(tmux send-keys *)",
+      "Bash(tmux capture-pane *)",
+      "Read(//c//**)",
+      "Read(//c/Users/32147/**)",
+      "Read(//c/Users/32147/.claude/**)"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+Runtime:
+- HarmonyOS emulator: 6.0.0.48(SP1DEVC00E47R4P11)
+- API version: 20
+- Device ABI: x86_64
+- HDC target used for verification: 127.0.0.1:5555
+
+Build:
+- Command-line SDK root: D:\Huawei\command-line-tools\sdk
+- HAP compatible API: 12
+- HAP target API: 17
+- Native ABI filter: x86_64
+- Required build env: RNOH_C_API_ARCH=1
+- Temporary/cache storage used during verification: F:\tmp, F:\npm-cache, F:\ohpm-cache
+
+Notes:
+- The local emulator command wrapper cannot pass -port to the installed Emulator.exe; verification used the already running EPhone600Tmp target at 127.0.0.1:5555.
+- C:\h is not used for this sample. Short-path worktrees were kept under F:\h during build.
+- The trigger uses the emulator host alias 10.0.2.2 to reach a local delayed HTTP image server on port 18080.

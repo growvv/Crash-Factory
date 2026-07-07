@@ -1,0 +1,53 @@
+{
+  "dataset": "themis-extension-harmony-crash-2026-06",
+  "app": "react-native-webview minimal tester",
+  "repository": "https://github.com/react-native-oh-library/react-native-webview",
+  "package": "com.example.webview145buggy",
+  "fixed_package": "com.example.webview145fixed",
+  "ability": "EntryAbility",
+  "issue": "#145",
+  "issue_url": "https://github.com/react-native-oh-library/react-native-webview/issues/145",
+  "fix_pr": "#146",
+  "fix_pr_url": "https://github.com/react-native-oh-library/react-native-webview/pull/146",
+  "fix_commit": "4baf51ceed3572e6596ae261a8fb1da74596c7c0",
+  "fix_commit_url": "https://github.com/react-native-oh-library/react-native-webview/commit/4baf51ceed3572e6596ae261a8fb1da74596c7c0",
+  "fix_evidence": "PR #146 fixes a postMessage crash by checking the WebViewEventParams returned from createWebViewEvent(\"onMessage\") before assigning result.data and result.lockIdentifier.",
+  "buggy_hap": "buggy.hap",
+  "fixed_hap": "fixed.hap",
+  "buggy_version": "react-native-webview before PR #146",
+  "fixed_version": "react-native-webview with PR #146",
+  "buggy_commit": "aa897f3ae1c052413ccd31e12dc14f914723fe77",
+  "fixed_commit": "4baf51ceed3572e6596ae261a8fb1da74596c7c0",
+  "harmonyos": "HarmonyOS 6.0.0.48 / API 20 emulator",
+  "build_sdk": "HarmonyOS command-line SDK at D:\\Huawei\\command-line-tools\\sdk, target API 17",
+  "compatible_api": 17,
+  "target_api": 17,
+  "device_abi": "x86_64",
+  "script_framework": "hdc shell aa + hdc shell uitest",
+  "trigger": "Install the tester HAP and start EntryAbility. aboutToAppear calls a minimal RNCWebView.postMessage path where createWebViewEvent(\"onMessage\") returns undefined, matching the null WebView event path guarded by PR #146.",
+  "validation": "The buggy HAP creates a jscrash with TypeError: Obj is not a Valid object at RNCWebView.ets:30. The fixed HAP completed six identical launches without a new matching jscrash.",
+  "crash_stack": "crash_stack.txt",
+  "script": "script.py",
+  "check": "check.py",
+  "fixed_check": "check_fixed.py",
+  "signatures": [
+    "Module name:com.example.webview145buggy",
+    "Reason:TypeError",
+    "Error name:TypeError",
+    "Error message:Obj is not a Valid object",
+    "at postMessage entry (entry/src/main/ets/pages/RNCWebView.ets:30:7)",
+    "at aboutToAppear entry (entry/src/main/ets/pages/Index.ets:9:5)"
+  ],
+  "fixed_negative_signatures": [
+    "Reason:TypeError",
+    "Error message:Obj is not a Valid object",
+    "RNCWebView.ets"
+  ],
+  "local_build_notes": [
+    "The sample uses a minimal HarmonyOS ArkTS harness instead of the full React Native/WebView runtime, preserving the exact postMessage undefined event crash fixed by PR #146.",
+    "Buggy RNCWebView.ets keeps the upstream faulty sequence: result = createWebViewEvent('onMessage'), then result.data = data.toString() without a null check.",
+    "Fixed RNCWebView.ets keeps the PR #146 behavior: if (result) { result.data = ...; result.lockIdentifier = ...; emit(...) }.",
+    "The two HAPs use separate bundle names, com.example.webview145buggy and com.example.webview145fixed, to keep faultlogger filtering unambiguous.",
+    "Both builds were produced with hvigor from D:\\Huawei\\command-line-tools\\bin\\hvigorw.bat and SDK 5.0.5(17)."
+  ]
+}

@@ -1,0 +1,1112 @@
+[
+  {
+    "repo": "alipay/SoloPi",
+    "stargazers_count": 6178,
+    "description": "SoloPi 自动化测试工具",
+    "topics": [
+      "adb",
+      "android",
+      "arkts",
+      "automated-testing",
+      "automation",
+      "harmony",
+      "mobile-testing",
+      "test-automation",
+      "ui-testing"
+    ]
+  },
+  {
+    "repo": "JackJiang2011/MobileIMSDK",
+    "stargazers_count": 6056,
+    "description": "原创全平台IM通信层框架，轻量级、高度提炼，历经10年、久经考验。可能是市面上唯一同时支持UDP+TCP+WebSocket三种协议的同类开源框架，支持 iOS、Android、Java、H5、小程序、Uniapp、鸿蒙Next，服务端基于Netty。",
+    "topics": [
+      "harmonyos-next",
+      "html5",
+      "im",
+      "netty",
+      "nio",
+      "push",
+      "socket",
+      "tcp",
+      "udp",
+      "uniapp",
+      "websocket"
+    ]
+  },
+  {
+    "repo": "xiaobaigroup/ClashBox",
+    "stargazers_count": 3781,
+    "description": "HarmonyOS NEXT的代理软件",
+    "topics": [
+      "arkts",
+      "arkui",
+      "clash",
+      "flclash",
+      "harmonyos",
+      "harmonyos-next",
+      "proxy",
+      "vless",
+      "vpn",
+      "vpn-client"
+    ]
+  },
+  {
+    "repo": "Chevey339/kelivo",
+    "stargazers_count": 2926,
+    "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
+    "topics": [
+      "ai",
+      "android",
+      "chatbot",
+      "chatbox",
+      "flutter",
+      "flutter-apps",
+      "harmony",
+      "harmonyos",
+      "ios",
+      "llm",
+      "openharmony"
+    ]
+  },
+  {
+    "repo": "Zitann/HarmonyOS-Haps",
+    "stargazers_count": 2494,
+    "description": "⚡️鸿蒙Next Hap安装包合集，如果您觉得有帮助，还请点亮一下 Star 🌟 哦~ 万分感谢！",
+    "topics": [
+      "harmonyos",
+      "harmonyos-next"
+    ]
+  },
+  {
+    "repo": "fenwii/OpenHarmony",
+    "stargazers_count": 1353,
+    "description": "华为鸿蒙分布式操作系统（Huawei HarmonyOS，纯血鸿蒙Harmony Next ），开源鸿蒙分布式操作系统（ OpenHarmony）开发技术交流，最全鸿蒙技术资料库，手册，指南，共建国产操作系统万物互联新生态。",
+    "topics": [
+      "5g",
+      "ai",
+      "architecture",
+      "development-tools",
+      "harmony",
+      "harmonyos",
+      "harmonyos-next",
+      "hisilicon",
+      "huawei",
+      "iot",
+      "kernel",
+      "linux",
+      "maps",
+      "microkernel",
+      "openharmony",
+      "operating-system",
+      "os",
+      "sensor",
+      "v2x",
+      "wearabledevice"
+    ]
+  },
+  {
+    "repo": "didi/dimina",
+    "stargazers_count": 876,
+    "description": "星河小程序 - 滴滴开源小程序 / Dimina MiniProgram - DiDi's Open-Source MiniProgram",
+    "topics": [
+      "android",
+      "arkts",
+      "harmonyos",
+      "ios",
+      "kotlin",
+      "miniapp",
+      "miniprogram",
+      "swift"
+    ]
+  },
+  {
+    "repo": "ohosvscode/arkTS",
+    "stargazers_count": 856,
+    "description": "🧩 VSCode鸿蒙ArkTS插件 ✨✍️ 支持各种补全/跳转 ⛺️ 支持codelinter检测代码错误 🎵 VSCode HarmonyOS ArkTS plugin for personal use ✨✍️ supports source code navigation and completion  ⛺️ supports codelinter to detect errors",
+    "topics": [
+      "arkts",
+      "development-tools",
+      "harmony",
+      "harmonyos",
+      "harmonyos-next",
+      "huawei",
+      "vscode",
+      "vscode-extensions"
+    ]
+  },
+  {
+    "repo": "wang-bin/avbuild",
+    "stargazers_count": 659,
+    "description": "ffmpeg花式编译. build tool for all platforms: iOS, android, ohos, raspberry pi, win32, uwp, linux, macOS etc.",
+    "topics": [
+      "android",
+      "apple-sillicon",
+      "bitcode",
+      "clang",
+      "ffmpeg",
+      "ios",
+      "libav",
+      "libffmpeg",
+      "linux",
+      "maccatalyst",
+      "macos",
+      "mingw",
+      "msvc",
+      "ohos",
+      "openharmony",
+      "raspberry-pi",
+      "uwp",
+      "vs2019",
+      "windows-phone",
+      "windows-xp"
+    ]
+  },
+  {
+    "repo": "HarmonyOS-Next/interview-handbook-project",
+    "stargazers_count": 538,
+    "description": "《面试通》鸿蒙原生应用，源码+教程",
+    "topics": [
+      "arkts",
+      "arkui",
+      "card",
+      "harmony"
+    ]
+  },
+  {
+    "repo": "Tencent/BqLog",
+    "stargazers_count": 537,
+    "description": "Maybe the world's fastest logging library. Lightweight & industrial-grade, battle-tested in Honor of Kings. C++/Java/C#/Kotlin/TS, Unity/Unreal/HarmonyOS. 可能是全球最快的日志库——轻量级且工业级，源自《王者荣耀》，支持多语言多平台",
+    "topics": [
+      "arkts",
+      "cpp",
+      "cross-platform",
+      "csharp",
+      "encryption",
+      "harmonyos",
+      "high-performance",
+      "ios",
+      "java",
+      "linux",
+      "logging",
+      "mac",
+      "nodejs",
+      "posix",
+      "server",
+      "typescript",
+      "unity",
+      "unix",
+      "unreal",
+      "windows"
+    ]
+  },
+  {
+    "repo": "Yricky/abcde",
+    "stargazers_count": 535,
+    "description": "openHarmony逆向工具包，初步支持反编译",
+    "topics": [
+      "arkts",
+      "compose-multiplatform",
+      "disassembler",
+      "harmony",
+      "harmonyos",
+      "kotlin-multiplatform"
+    ]
+  },
+  {
+    "repo": "linwu-hi/open_neteasy_cloud",
+    "stargazers_count": 363,
+    "description": "鸿蒙ArkTS仿网易云",
+    "topics": [
+      "arkts",
+      "harmonyos"
+    ]
+  },
+  {
+    "repo": "harmony-on-android/HOA",
+    "stargazers_count": 273,
+    "description": "Run OpenHarmony hap on Android",
+    "topics": [
+      "android",
+      "harmonyos",
+      "openharmony"
+    ]
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "stargazers_count": 272,
+    "description": "A basic browser on HarmonyOS NEXT!",
+    "topics": [
+      "arkui",
+      "harmonyos",
+      "harmonyos-next",
+      "openharmony"
+    ]
+  },
+  {
+    "repo": "ecnusse/Kea2",
+    "stargazers_count": 262,
+    "description": "Fusing automated UI testing with scripts (property-based testing) for effectively fuzzing Android apps",
+    "topics": [
+      "android",
+      "auto-assertions",
+      "crashing-bugs",
+      "fastbot",
+      "harmonyos",
+      "kea",
+      "logic-bugs",
+      "openharmony",
+      "property-based-testing",
+      "scripted-based-testing",
+      "uiautomator2"
+    ]
+  },
+  {
+    "repo": "Wscats/openharmony-sheet",
+    "stargazers_count": 242,
+    "description": "📊从零开始使用华为鸿蒙 OpenHarmony 开发游戏和表格渲染引擎",
+    "topics": [
+      "canvas",
+      "excel",
+      "harmony",
+      "harmonyos",
+      "huawei",
+      "openharmony",
+      "sheet",
+      "sheets"
+    ]
+  },
+  {
+    "repo": "Chenlvin/Melotopia-HMOS",
+    "stargazers_count": 225,
+    "description": "Melotopia For HarmonyOS",
+    "topics": [
+      "harmonyos-next"
+    ]
+  },
+  {
+    "repo": "Wscats/awesome-harmony",
+    "stargazers_count": 217,
+    "description": "收录来源于网上鸿蒙系统开发的相关资料",
+    "topics": [
+      "awesome",
+      "component",
+      "harmony",
+      "harmonyos",
+      "openharmony",
+      "reference",
+      "tutorial"
+    ]
+  },
+  {
+    "repo": "linhay/harmony-next.skills",
+    "stargazers_count": 196,
+    "description": "🚀 Expert guidance for HarmonyOS NEXT (API 12+) development. Covers IDE operations, performance tuning, architecture (HAP/HAR/HSP), and automation testing.",
+    "topics": [
+      "arkts",
+      "automation-testing",
+      "deveco-studio",
+      "harmonyos",
+      "harmonyos-next",
+      "openharmony",
+      "performance-tuning"
+    ]
+  },
+  {
+    "repo": "jd-opensource/arkdecompiler",
+    "stargazers_count": 185,
+    "description": "HarmonyOS NEXT Decompiler(纯血鸿蒙反编译器)",
+    "topics": [
+      "blackhat",
+      "decompiler",
+      "harmonyos-next",
+      "reverse-engineering",
+      "security-tools",
+      "securityresearch",
+      "static-analysis",
+      "vulnerability"
+    ]
+  },
+  {
+    "repo": "Chenlvin/CloudMusic-HarmonyOSNext",
+    "stargazers_count": 152,
+    "description": "CloudMusic For HarmonyOS NEXT",
+    "topics": [
+      "harmonyos-next"
+    ]
+  },
+  {
+    "repo": "asmjmp0/xpanda",
+    "stargazers_count": 148,
+    "description": "a panda executable file decompiler of HarmonyOS Next(鸿蒙反编译器)",
+    "topics": [
+      "ark-ts",
+      "decompiler",
+      "harmonyos-next"
+    ]
+  },
+  {
+    "repo": "banggx/account_app_harmonyos",
+    "stargazers_count": 132,
+    "description": "原生鸿蒙ArkTs 记账助手APP",
+    "topics": [
+      "arkts",
+      "harmony",
+      "harmonyos"
+    ]
+  },
+  {
+    "repo": "787107497/harmony-utils",
+    "stargazers_count": 117,
+    "description": "harmony-utils 一款高效的OpenHarmony/HarmonyOS工具包，封装了常用工具类，提供一系列简单易用的方法。帮助开发者快速构建鸿蒙应用。",
+    "topics": [
+      "dialog",
+      "harmony",
+      "harmony-next",
+      "harmonyos",
+      "json",
+      "openharmony",
+      "utils"
+    ]
+  },
+  {
+    "repo": "harmoninux/Harmonix",
+    "stargazers_count": 112,
+    "description": "A terminal for running Linux ELF binary on HarmonyOS PC.",
+    "topics": [
+      "alpine",
+      "alpine-linux",
+      "chroot",
+      "container",
+      "harmony",
+      "harmonyos",
+      "harmonyos-next",
+      "linux",
+      "linux-shell",
+      "openharmony",
+      "proot",
+      "rootfs",
+      "shell",
+      "term",
+      "terminal",
+      "virtualization"
+    ]
+  },
+  {
+    "repo": "DengShiyingA/harmonyos-ai-skill",
+    "stargazers_count": 105,
+    "description": "鸿蒙(HarmonyOS NEXT)开发知识包,一份源文件自动产出 Claude Code / Cursor / Copilot / Codex / Gemini CLI / Windsurf / ChatGPT 等 11+ AI 工具的配置文件,让 AI 像熟读华为文档的工程师一样帮你写 ArkTS / ArkUI。",
+    "topics": [
+      "agents-md",
+      "ai-coding-assistant",
+      "arkts",
+      "arkui",
+      "claude-code",
+      "cline",
+      "continue-dev",
+      "copilot",
+      "cursor",
+      "gemini-cli",
+      "harmonyos",
+      "harmonyos-next",
+      "llm-prompts",
+      "skill",
+      "windsurf"
+    ]
+  },
+  {
+    "repo": "Z-P-J/AnimeZ",
+    "stargazers_count": 98,
+    "description": "AnimeZ，OpenHarmony开源看动漫应用",
+    "topics": [
+      "anime",
+      "harmonyos",
+      "openharmony",
+      "video",
+      "video-player"
+    ]
+  },
+  {
+    "repo": "iHongRen/hpack",
+    "stargazers_count": 93,
+    "description": "鸿蒙HarmonyOS应用内部测试分发，一键签名打包分发工具。",
+    "topics": [
+      "harmony",
+      "harmonyos",
+      "harmonyos-next"
+    ]
+  },
+  {
+    "repo": "niuhuan/copi-ohos",
+    "stargazers_count": 84,
+    "description": "鸿蒙NEXT 拷贝漫画客户端 ",
+    "topics": [
+      "arkts",
+      "harmony",
+      "open-harmony",
+      "picacg",
+      "picacomic",
+      "r18",
+      "rust"
+    ]
+  },
+  {
+    "repo": "HuolalaTech/hll-wp-therouter-harmony",
+    "stargazers_count": 81,
+    "description": "A framework for assisting in the renovation of HarmonyOS componentization(帮助 App 进行组件化改造的动态路由框架)",
+    "topics": [
+      "harmony",
+      "harmonyos",
+      "harmonyos-next",
+      "navigation",
+      "router",
+      "therouter"
+    ]
+  },
+  {
+    "repo": "bytedance/rdbStore",
+    "stargazers_count": 74,
+    "description": "字节跳动鸿蒙生态数据库组件，支撑字节系鸿蒙应用数据库相关能力。",
+    "topics": [
+      "database",
+      "harmony",
+      "harmonyos",
+      "openharmony",
+      "rdbstore",
+      "relational-databases"
+    ]
+  },
+  {
+    "repo": "iotjin/JhHarmonyDemo",
+    "stargazers_count": 69,
+    "description": "鸿蒙Next项目- 实现一些常用效果、封装通用组件和工具类 | 高仿微信UI",
+    "topics": [
+      "aes",
+      "alert",
+      "arkts",
+      "arkui",
+      "axios",
+      "cryptojs",
+      "form",
+      "harmony",
+      "harmonyos-next",
+      "indexlist",
+      "input",
+      "jh",
+      "list",
+      "module",
+      "pop",
+      "toast",
+      "utils",
+      "wechat"
+    ]
+  },
+  {
+    "repo": "Wscats/sheet",
+    "stargazers_count": 63,
+    "description": "📊OpenHarmony Sheet 表格渲染引擎",
+    "topics": [
+      "canvas",
+      "excel",
+      "harmony",
+      "harmonyos",
+      "huawei",
+      "openharmony",
+      "sheet",
+      "sheets"
+    ]
+  },
+  {
+    "repo": "XiaoChuangll/OpenStore",
+    "stargazers_count": 61,
+    "description": "OpenStore是一个专注于鸿蒙（HarmonyOS）应用发现与分享的第三方应用商店平台。它致力于为用户提供最新、最热门的鸿蒙应用，包含应用探索、专题推荐、榜单排行、应用投稿等功能。",
+    "topics": [
+      "harmonyos",
+      "harmonyos-next",
+      "openstore",
+      "store"
+    ]
+  },
+  {
+    "repo": "xiaobaigroup/HomoLauncher",
+    "stargazers_count": 56,
+    "description": "A Minecaft:Java Edition Launcher for HarmonyOS NEXT",
+    "topics": [
+      "arkts",
+      "harmonyos",
+      "harmonyos-next",
+      "minecraft",
+      "minecraft-launcher"
+    ]
+  },
+  {
+    "repo": "hefengbao/jingmo-for-HarmonyOS",
+    "stargazers_count": 54,
+    "description": "京墨（鸿蒙版）,技术栈使用官方提供的 ArkTS、ArkUI、ArkData、ArkWeb、NetworkKit 等",
+    "topics": [
+      "arkdata",
+      "arkts",
+      "arkui",
+      "arkweb",
+      "harmonyos-next"
+    ]
+  },
+  {
+    "repo": "iamhyc/Aigis",
+    "stargazers_count": 54,
+    "description": "yet another TOTP 2FA Authenticator for HarmonyOS NEXT.",
+    "topics": [
+      "2fa",
+      "arkts",
+      "authenticator",
+      "harmonyos",
+      "harmonyos-next",
+      "hotp",
+      "steam",
+      "totp"
+    ]
+  },
+  {
+    "repo": "OHPG/FinVideo",
+    "stargazers_count": 52,
+    "description": "Jellyfin video client for HarmonyOS.",
+    "topics": [
+      "arkts",
+      "harmonyos",
+      "harmonyos-next",
+      "jellyfin",
+      "ohos",
+      "player"
+    ]
+  },
+  {
+    "repo": "awaLiny2333/STUFFS_NEXT",
+    "stargazers_count": 51,
+    "description": "A HarmonyOS NEXT App to Help You Record Your Work and Plan Your Schedule",
+    "topics": [
+      "arkui",
+      "harmonyos",
+      "harmonyos-next",
+      "openharmony"
+    ]
+  },
+  {
+    "repo": "eternaljust/Msea_HarmonyOS",
+    "stargazers_count": 49,
+    "description": "一款虫部落搜索论坛第三方鸿蒙 App，使用 ArkTS 与 ArkUI 声明式开发，采用最新的 HarmonyOS  API 9 Stage 模型，支持 HarmonyOS 3.1.0(API 9) 系统及以上。HarmonyOS 正在学习中 💪",
+    "topics": [
+      "arkts",
+      "arkui",
+      "harmonyos",
+      "huawei"
+    ]
+  },
+  {
+    "repo": "Wscats/flappy",
+    "stargazers_count": 47,
+    "description": "🐧OpenHarmony Flappy Bird",
+    "topics": [
+      "flappy",
+      "flappy-bird",
+      "flappybird",
+      "harmonyos",
+      "huawei",
+      "openharmony"
+    ]
+  },
+  {
+    "repo": "ohosvscode/ohos_electron_hap",
+    "stargazers_count": 47,
+    "description": "📱 一个基于 HarmonyOS 平台的 Electron 应用程序包（HAP）项目模板，提供完整的工具链和示例代码，帮助开发者将 Electron 应用无缝移植到鸿蒙设备。支持悬浮窗、系统权限管理、多窗口协同等鸿蒙原生特性，内置调试工具和权限配置指南。",
+    "topics": [
+      "harmonyos-next",
+      "openharmony"
+    ]
+  },
+  {
+    "repo": "iHongRen/SandboxFinder",
+    "stargazers_count": 47,
+    "description": "鸿蒙沙箱文件浏览器",
+    "topics": [
+      "harmonyos",
+      "harmonyos-next",
+      "sandbox"
+    ]
+  },
+  {
+    "repo": "DawningW/CoralReefPlayer",
+    "stargazers_count": 47,
+    "description": "珊瑚礁播放器，一款现代化跨平台流媒体播放器库，支持 RTSP、RTP 和 MJPEG over HTTP 流，提供可定制、高性能、低延迟的推拉流、编解码及录像能力",
+    "topics": [
+      "cangjie",
+      "harmonyos",
+      "low-latency",
+      "mjpeg-stream",
+      "openharmony",
+      "rtp",
+      "rtsp"
+    ]
+  },
+  {
+    "repo": "softfatgay/harmony-netease",
+    "stargazers_count": 46,
+    "description": "鸿蒙仿网易严选",
+    "topics": [
+      "arkts",
+      "arkui",
+      "harmony",
+      "js"
+    ]
+  },
+  {
+    "repo": "zhengzaihong/rxnet",
+    "stargazers_count": 45,
+    "description": "RxNet 是一款专为 Flutter 开发的跨平台网络请求工具，贴合原生开发习惯，几乎零学习成本即可上手。它不仅让网络通信更丝滑，还支持丰富的功能组合，助你构建高性能、可维护的移动应用，已经支持Android、ios、windows、linux、macos、Web、HarmonyOS",
+    "topics": [
+      "android",
+      "cache",
+      "dart",
+      "dio",
+      "flutter",
+      "harmonyos",
+      "harmonyos-next",
+      "http",
+      "http-client",
+      "https",
+      "ios",
+      "network",
+      "request",
+      "web",
+      "windows"
+    ]
+  },
+  {
+    "repo": "JackJiang2011/harmonychat",
+    "stargazers_count": 41,
+    "description": "一个简洁的鸿蒙NEXT上的WebSocket协议聊天客户端，基于MobileIMSDK通信库，有完善的网络通信通力、简洁的聊天界面UI、合理的代码拆分和逻辑实现，适合学习研究或直接用于简单的聊天单面项目中。",
+    "topics": [
+      "arkts",
+      "chat",
+      "harmonyos-next",
+      "im",
+      "mobileimsdk",
+      "websocket"
+    ]
+  },
+  {
+    "repo": "gracienewd/openharmony-App-YunmoAi",
+    "stargazers_count": 37,
+    "description": "YunMo是一款Ai对话（GPT、Ginimi、文心一言、通义千问等大语言模型）、文字创作，支持 文生图、图生图，支持鸿蒙，Android，iOS，H5的智能应用。",
+    "topics": [
+      "ai",
+      "app",
+      "arkts",
+      "chat",
+      "flutter",
+      "ginimi",
+      "gpt",
+      "harmony"
+    ]
+  },
+  {
+    "repo": "Hny0305Lin/Haohanyh-HAMOS-ProjectX",
+    "stargazers_count": 35,
+    "description": "Haohanyh-HAMOS-ProjectX Hi3861+华为云IoTDA+Android APP......",
+    "topics": [
+      "android-app",
+      "bearpi",
+      "haohanyh",
+      "harmonyos",
+      "hispark-wifi-iot",
+      "huawei",
+      "huawei-cloud",
+      "onenet",
+      "openharmony"
+    ]
+  },
+  {
+    "repo": "yabi-zzh/simple-live-ohos",
+    "stargazers_count": 35,
+    "description": "简洁的多平台直播聚合应用 HarmonyOS NEXT 版，支持B站/斗鱼/虎牙/抖音",
+    "topics": [
+      "bilibili",
+      "douyin",
+      "douyu",
+      "flutter",
+      "harmonyos-next",
+      "huya",
+      "live-streaming",
+      "ohos"
+    ]
+  },
+  {
+    "repo": "ohos-rs/ohos-openssl",
+    "stargazers_count": 31,
+    "description": "A precompiled OpenSSL for HarmonyOS",
+    "topics": [
+      "harmonynext",
+      "harmonyos",
+      "openharmony",
+      "openssl"
+    ]
+  },
+  {
+    "repo": "Joker-x-dev/HarmonyKit",
+    "stargazers_count": 31,
+    "description": "一个开箱即用的 HarmonyOS 快速开发框架 | An out-of-the-box HarmonyOS rapid development framework",
+    "topics": [
+      "arkts",
+      "arkui",
+      "boilerplate",
+      "framework",
+      "harmonyos",
+      "harmonyos-next",
+      "huawei",
+      "mobile",
+      "mvvm",
+      "openharmony",
+      "starter-kit",
+      "typescript"
+    ]
+  },
+  {
+    "repo": "collaborative-creation/etohos",
+    "stargazers_count": 29,
+    "description": "EasyTier for 鸿蒙",
+    "topics": [
+      "easytier",
+      "flutter",
+      "harmonyos",
+      "harmonyos-next",
+      "ohos"
+    ]
+  },
+  {
+    "repo": "Charles-Stark/Youtube-Music-ArkTS-Clone",
+    "stargazers_count": 28,
+    "description": "鸿蒙 ArkTS 仿 YouTube Music app",
+    "topics": [
+      "arkts",
+      "harmonyos"
+    ]
+  },
+  {
+    "repo": "LZZLHY/amcl",
+    "stargazers_count": 26,
+    "description": "AMCL — 首款鸿蒙版全量Java版我的世界启动器",
+    "topics": [
+      "arkts",
+      "harmony-next",
+      "harmonyos",
+      "launcher",
+      "minecraft",
+      "mobileglues",
+      "openjdk"
+    ]
+  },
+  {
+    "repo": "openharmony-rs/ohos-sys",
+    "stargazers_count": 26,
+    "description": "FFI-Bindings for OpenHarmony",
+    "topics": [
+      "ffi",
+      "ohos",
+      "openharmony",
+      "rust"
+    ]
+  },
+  {
+    "repo": "HarmonyCandies/pull_to_refresh",
+    "stargazers_count": 22,
+    "description": "ArkTS plugin for building pull to refresh effects with PullToRefresh  quickly.",
+    "topics": [
+      "arkts",
+      "pull-to-refresh"
+    ]
+  },
+  {
+    "repo": "HarmonyCandies/loading_more_list",
+    "stargazers_count": 22,
+    "description": "A loading more list which supports List,Grid,WaterFlow.",
+    "topics": [
+      "arkts",
+      "grid",
+      "list",
+      "load-more",
+      "waterflow"
+    ]
+  },
+  {
+    "repo": "XiaoChuangll/Melotopia",
+    "stargazers_count": 21,
+    "description": "鸿蒙原生音乐播放器 - 全场景设备适配 本项目为第三方应用，应用本身不提供在线服务，仅提供UI界面",
+    "topics": [
+      "harmonyos-next"
+    ]
+  },
+  {
+    "repo": "yongoe1024/RdbPlus",
+    "stargazers_count": 19,
+    "description": "哈啰出行SQLite的ORM框架，无需编写sql代码，通过装饰器解析表结构，一行搞定增删改查",
+    "topics": [
+      "arkts",
+      "harmonyos",
+      "orm",
+      "rdb",
+      "sqlite",
+      "util"
+    ]
+  },
+  {
+    "repo": "XiyaoSoftware/binaryripper",
+    "stargazers_count": 18,
+    "description": "Binary Ripper™ is a commercial decompiler for HarmonyOS Ark & Android Dalvik Bytecode. This repository releases the free, non-commercial edition and tracks public issues and bug reports. Commercial usage and licensing: sales@binaryripper.com.",
+    "topics": [
+      "abc",
+      "android",
+      "arkts",
+      "dalvik",
+      "decompiler",
+      "dex",
+      "harmonyos"
+    ]
+  },
+  {
+    "repo": "awaLiny2333/SmoothLyrics_NEXT",
+    "stargazers_count": 18,
+    "description": "Apple Music like lyrics animation demo on HarmonyOS NEXT (API12) ",
+    "topics": [
+      "arkui",
+      "harmonyos",
+      "harmonyos-next",
+      "openharmony"
+    ]
+  },
+  {
+    "repo": "Aloereed/aloeplayer_ohos",
+    "stargazers_count": 17,
+    "description": "AloePlayer: a cross-platform local media player.",
+    "topics": [
+      "aloeplayer",
+      "flutter",
+      "harmonyos-next",
+      "openharmony"
+    ]
+  },
+  {
+    "repo": "chenyy0708/wanharmony",
+    "stargazers_count": 16,
+    "description": "WanAndroid鸿蒙ArkUI简易版，UI仔练手",
+    "topics": [
+      "ark",
+      "arkts",
+      "arkui",
+      "harmonyos",
+      "wanandroid"
+    ]
+  },
+  {
+    "repo": "mpv-ohos/libmpv-ohos-build",
+    "stargazers_count": 16,
+    "description": "libmpv for OpenHarmony",
+    "topics": [
+      "build",
+      "harmonyos",
+      "harmonyos-next",
+      "libmpv",
+      "mpv",
+      "openharmony"
+    ]
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "stargazers_count": 16,
+    "description": "Wake-on-LAN on HarmonyOS NEXT",
+    "topics": [
+      "arkts",
+      "harmonyos",
+      "harmonyos-next",
+      "wake-on-lan"
+    ]
+  },
+  {
+    "repo": "openharmony-zig/zig-napi",
+    "stargazers_count": 15,
+    "description": "A zig tool use zig to build arkts-module and node add-on",
+    "topics": [
+      "napi",
+      "nodejs",
+      "openharmony",
+      "zig"
+    ]
+  },
+  {
+    "repo": "CQULeaf/HarmonyOS-App-Development",
+    "stargazers_count": 15,
+    "description": "重庆大学2024年秋移动应用软件开发课程实验与项目代码，包含基于 HarmonyOS 开发的实验项目（计算24点、拼图游戏、记账APP、记事簿APP）以及完整的前后端分离实现，后端使用 Spring Boot 和 MyBatis Plus。",
+    "topics": [
+      "app-development",
+      "arkts",
+      "chongqing-university",
+      "deveco-studio",
+      "harmonyos",
+      "mybatis-plus",
+      "spring-boot"
+    ]
+  },
+  {
+    "repo": "popsiclelmlm/Hey",
+    "stargazers_count": 14,
+    "description": "HarmonyOS VPN client powered by Xray",
+    "topics": [
+      "arkts",
+      "harmonyos",
+      "harmonyos-next",
+      "mobile-vpn",
+      "native",
+      "network-extension",
+      "openharmony",
+      "proxy",
+      "socks5",
+      "trojan",
+      "tun",
+      "v2ray",
+      "vless",
+      "vmess",
+      "vpn",
+      "vpn-client",
+      "xray",
+      "xray-core"
+    ]
+  },
+  {
+    "repo": "ohosvscode/harmony-next-pipeline",
+    "stargazers_count": 14,
+    "description": "🤖 harmony-next-pipeline 是一个用于自动化构建、测试和部署 HarmonyOS 应用程序的 CI/CD pipeline。通过该 pipeline，开发者能够在每次提交代码时，自动执行构建、签名和发布的流程，极大简化了应用程序的开发和发布过程。该项目利用 GitHub Actions 实现了集成自动化，包括依赖项管理、应用程序构建、证书签名和将最终构建的 .hap 文件上传至 GitHub Releases，确保了构建和部署的高效和一致性。",
+    "topics": [
+      "arkts",
+      "cicd",
+      "github-actions",
+      "harmonyos",
+      "harmonyos-next",
+      "openharmony",
+      "pipeline"
+    ]
+  },
+  {
+    "repo": "ssj4429108/OkRequest",
+    "stargazers_count": 14,
+    "description": "OkRequest 是一个基于Httpclient4cj(OkHttp)的高效率 ArkTs HTTP 客户端",
+    "topics": [
+      "arkts",
+      "cangjie",
+      "harmonyos",
+      "http-client",
+      "request"
+    ]
+  },
+  {
+    "repo": "TwinklerG/Star-Note",
+    "stargazers_count": 14,
+    "description": "南京大学《移动互联网应用开发》期中项目——鸿蒙应用",
+    "topics": [
+      "arkts",
+      "harmonyos"
+    ]
+  },
+  {
+    "repo": "awaLiny2333/Linys_Ani_Examples_NEXT",
+    "stargazers_count": 14,
+    "description": "Examples and playgrounds to try HarmonyOS NEXT animations!",
+    "topics": [
+      "arkui",
+      "harmonyos",
+      "harmonyos-next",
+      "openharmony"
+    ]
+  },
+  {
+    "repo": "amazingcoderpro/HarmonyOS_2048",
+    "stargazers_count": 13,
+    "description": "鸿蒙HarmonyOS ArkTS实现 2048 小游戏",
+    "topics": [
+      "arkts",
+      "game",
+      "harmony",
+      "harmonyos"
+    ]
+  },
+  {
+    "repo": "Aloereed/llama.cpp-server-ohos",
+    "stargazers_count": 13,
+    "description": "Llama.cpp server for OpenHarmony",
+    "topics": [
+      "cpp",
+      "harmonyos-next",
+      "llama",
+      "llamacpp",
+      "openharmony"
+    ]
+  },
+  {
+    "repo": "richerfu/node-addon-api-ohos",
+    "stargazers_count": 13,
+    "description": "node-addon-api for HarmonyOS/HarmonyNext",
+    "topics": [
+      "harmony",
+      "harmonyos",
+      "harmonyos-next",
+      "n-api",
+      "node-addon-api"
+    ]
+  },
+  {
+    "repo": "frankzhangv5/ScreenCast",
+    "stargazers_count": 13,
+    "description": "A simple cross-platform screen cast application powered by QT6, support Android & Openharmony.",
+    "topics": [
+      "android",
+      "openharmony",
+      "scrcpy",
+      "screencast",
+      "vysor"
+    ]
+  },
+  {
+    "repo": "virogu/ComposeScrcpyTool",
+    "stargazers_count": 13,
+    "description": "scrcpy gui for desktop, supporting Android screen mirroring, and file/process management for both Android and HarmonyOS. 支持安卓设备Scrcpy投屏、安卓和鸿蒙设备文件管理、进程管理的桌面辅助工具。",
+    "topics": [
+      "adb",
+      "android",
+      "compose-multiplatform",
+      "harmonyos",
+      "hdc",
+      "kotlin",
+      "openharmony",
+      "scrcpy",
+      "scrcpy-gui",
+      "scrcpy-ui"
+    ]
+  },
+  {
+    "repo": "WisdomGardenInc/Cloak",
+    "stargazers_count": 12,
+    "description": "Cloak - A Hybrid Development Framework for HarmonyOS",
+    "topics": [
+      "capacitor",
+      "capacitor-plugin",
+      "cloak",
+      "cordova",
+      "cordova-plugin",
+      "h5",
+      "harmonyos",
+      "harmonyos-next",
+      "hybrid",
+      "hybrid-app",
+      "jsbridge",
+      "webview",
+      "wisdomgarden",
+      "wisdomgarden-cloak"
+    ]
+  }
+]

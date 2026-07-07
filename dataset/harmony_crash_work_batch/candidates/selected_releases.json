@@ -1,0 +1,677 @@
+[
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v2.0.0-beta",
+    "name": "v2.0.0-beta",
+    "date": "2026-05-29T13:48:45Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v2.0.0-beta",
+    "assets": "HMOS-release-home-default-unsigned.hap,OHOS-release-home-default-unsigned.hap",
+    "body": "### Abstract 简述\r\n\r\nA groundbreaking update!\r\nIntroducing new technologies and better codes into BrowserCat!\r\n\r\n一个船新的更新！\r\n将很多新技术和更好的代码代入冲浪喵！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n### More Info 更多说明\r\n\r\nIn this release, HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS 6.1 (API 23).\r\nOHOS-home-default-unsigned.hap is the unsigned product targeted at OpenHarmony 6.1 (API 23).\r\n\r\n在这个发行版中，HMOS-release-home-default-unsigned.hap 是针对 HarmonyOS 6.1（API 23）的未签名产品。\r\nOHOS-release-home-default-unsigned.hap 是针对 OpenHarmony 6.1（API 23）的未签名产品。"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.8.1-beta",
+    "name": "1.8.1-beta",
+    "date": "2026-01-30T13:31:47Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.8.1-beta",
+    "assets": "HMOS-home-default-unsigned.hap",
+    "body": "**Abstract 简述**\r\n\r\nAn innovative update!\r\nBringing powerful Context Menu into BrowserCat!\r\nHappy New Year!!!\r\n\r\n一个开创性的更新！\r\n将强大的右键菜单带入冲浪喵！\r\n新年快乐！！！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n**More Info 更多说明**\r\n\r\nIn this release, HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS 6.0.\r\n\r\n在这个发行版中，HMOS-home-default-unsigned.hap 是针对 HarmonyOS 6.0的未签名产品。\r\n"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.8.0-beta",
+    "name": "v1.8.0-beta",
+    "date": "2026-01-19T11:54:07Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.8.0-beta",
+    "assets": "HMOS-home-default-unsigned.hap",
+    "body": "**Abstract 简述**\r\n\r\nA summarizing update! Now releasing towards HarmonyOS 6.0.1 (API21)! \r\nThis release is made as much sure as possible to contain no functional errors, after a two-month-long daily test!\r\nSee you in 2026!\r\n\r\n一个总结性的更新！正式面向 HarmonyOS 6.0.1 (API21) 发布！\r\n经过长达两个月的日常使用与检验，尽可能确保此 Release 没有功能性错误！\r\n我们 2026 年见！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n**More Info 更多说明**\r\n\r\nIn this release, HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS 6.0.\r\n\r\n在这个发行版中，HMOS-home-default-unsigned.hap 是针对 HarmonyOS 6.0的未签名产品。\r\n"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.7.10-beta",
+    "name": "v1.7.10-beta",
+    "date": "2025-11-29T12:32:43Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.7.10-beta",
+    "assets": "HMOS-home-default-unsigned.hap",
+    "body": "**Abstract 简述**\r\n\r\nA future-oriented update! Now releasing towards HarmonyOS 6.0 (API20)! Bringing Passkey support, Zones, Http Auth, Hover & Advanced Effects, EasyList support, manual tabs unloading, tabs shrinking, 3rd party cookies access and more performance\r\nimprovements into BrowserCat~\r\n\r\n一个面向未来的更新！正式面向 HarmonyOS 6.0（API20）发布！将 Passkey 支持、工作区、Http Auth、高级视觉效果、EasyList 支持、鼠标悬浮效果、手动睡眠标签页、自动缩小标签页、第三方 Cookies 访问、更多性能优化等带入冲浪喵～\r\n\r\nCAUTION: We changed our bundle name in this update, as a mysterious dev has already registered the bundle name of BrowserCat in the App Gallery... But this comes out as an unexpected gift as bunch of historical left over problems are then discarded?\r\n\r\n注意： 我们在此版本中更换了包名，因为有神秘开发者率先将冲浪喵在应用市场抢注了……不过也因祸得福彻底丢弃了大量历史遗留问题？\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n**More Info 更多说明**\r\n\r\nIn this release, HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS 6.0.\r\n\r\n在这个发行版中，HMOS-home-default-unsigned.hap 是针对 HarmonyOS 6.0的未签名产品。\r\n"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.7.9-beta",
+    "name": "v1.7.9-beta",
+    "date": "2025-10-25T10:44:14Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.7.9-beta",
+    "assets": "HMOS-home-default-unsigned.hap",
+    "body": "**Abstract 简述**\r\n\r\n一个突破性的更新！将多窗口支持、PC / 2in1 使用特化、完全性能优化、启动速度优化……以及更全面的使用体验带入冲浪喵～\r\n\r\nA breakthrough update! Bringing multi-window support, PC / 2in1 optimization, full performance optimization, launch speed optimization... and a more well-rounded using experience into BrowserCat~\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n**More Info 更多说明**\r\n\r\nIn this release, HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS NEXT.\r\n\r\n在这个发行版中，HMOS-home-default-unsigned.hap 是针对 HarmonyOS NEXT 的未签名产品。"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.7.8-beta",
+    "name": "v1.7.8-beta",
+    "date": "2025-09-13T07:36:32Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.7.8-beta",
+    "assets": "HMOS-home-default-unsigned.hap",
+    "body": " **Abstract 简述** \r\n\r\n一个补充性的更新！将权限申请、更好的页面内搜索、网页打印、Blob 下载支持、代理下载支持、跨设备接续等功能带入冲浪喵～\r\n肥肠建议安装此更新！！！\r\n\r\nA supplementary update! Bringing Permission Request, better in-page searching, web printing, Blob download support, proxy enabled download support and cross-device continuation support into BrowserCat~\r\nSTRONGLY RECOMMENDED！！！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n**More Info 更多说明** \r\n\r\nIn this release, HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS NEXT.\r\n\r\n在这个发行版中，HMOS-home-default-unsigned.hap 是针对 HarmonyOS NEXT 的未签名产品。"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.7.7-beta",
+    "name": "HarmonyOS PC Compatible | v1.7.7-beta",
+    "date": "2025-06-07T12:51:18Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.7.7-beta",
+    "assets": "HMOS-home-default-unsigned.hap",
+    "body": " **Abstract 简述** \r\n\r\n一个与时俱进的更新，将历史记录索引和鸿蒙PC适配带入冲浪喵～\r\n肥肠建议安装此更新！！！\r\n\r\nAn update advanced with time, bringing History indexing and HarmonyOS PC Compatibility into BrowserCat!\r\nSTRONGLY RECOMMENDED！！！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n**More Info 更多说明** \r\n\r\nIn this release, HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS NEXT.\r\n\r\n在这个发行版中，HMOS-home-default-unsigned.hap 是针对 HarmonyOS NEXT 的未签名产品。"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.7.6-beta",
+    "name": "v1.7.6-beta",
+    "date": "2025-05-12T11:55:51Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.7.6-beta",
+    "assets": "app_icon.png,entry.hap,gallery_1.png,gallery_2.png,gallery_3.png,gallery_4.png,HMOS-home-default-unsigned.hap,manifest.json,OHOS-home-default-unsigned.hap",
+    "body": " **Abstract 简述** \r\n\r\n一个普通的更新，将故障日志查看、性能指示器和大量体验与性能优化带入冲浪喵～\r\n实现了更好的显示区域避让，尝试修复了计算缓存卡顿、历史面板打开卡顿、下载文件名 uri 不解码、自动抓取搜索词加号不解码等体验问题。\r\n并且升级到了 API 16！\r\n肥肠建议安装此更新！！！\r\n\r\nA normal update, bringing fault logs viewer, performance monitor and quite a lot of experience & performance optimizations into BrowserCat!\r\nImplemented a better safe area display policy, and tried to fix experience issues like lags when calculating cache size, lags when opening History panel, download file name not decoding from uri codes, and plus signs in auto extracted search keywords not being replaced by spaces, etc.\r\nAnd upgraded to API 16!\r\nSTRONGLY RECOMMENDED！！！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n **Meow 喵** \r\n\r\nCheck this out，看看这个：\r\n\r\nhttps://gitee.com/one-day-accounting/oh-store\r\n\r\n**More Info 更多说明** \r\n\r\nIn this release, OHOS-home-default-unsigned.hap is the unsigned product targeted at the OpenHarmony OS while HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS NEXT.\r\nIn addition, entry.hap is the auto-signed product targeted at the OpenHarmony OS for extra usage.\r\n\r\nCaution! All OpenHarmony OS products have no share feature due to the **kit.ShareKit**'s absence on the platform!\r\n\r\n在这个发行版中，OHOS-home-default-unsigned.hap 是针对 OpenHarmony 操作系统的未签名产品，而 HMOS-home-default-unsigned.hap 是针对 HarmonyOS NEXT 的未签名产品。\r\n此外，entry.hap 是针对 OpenHarmony 操作系统的自动签名产品，以供额外使用。\r\n\r\n注意！由于 **kit.ShareKit** 在平台上的缺席，所有的 OpenHarmony 操作系统产品都没有分享功能！"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.7.4-beta",
+    "name": "v1.7.4-beta",
+    "date": "2025-01-02T12:23:57Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.7.4-beta",
+    "assets": "app_icon.png,entry.hap,gallery_1.png,gallery_2.png,gallery_3.png,gallery_4.png,HMOS-home-default-unsigned.hap,manifest.json,OHOS-home-default-unsigned.hap",
+    "body": " **Abstract 简述** \r\n\r\nA major update, bringing Keyboard shortcuts, In-page searching, JavaScript management and No picture mode into BrowserCat!\r\nAND, fixed download saving failure, download wrong file name problems, PLEASE INSTALL THIS UPDATE!\r\n\r\n一个主要更新，将键盘快捷键、页面内搜索、JS 管理和无图模式带入冲浪喵～\r\n并且修复了下载无法保存、下载文件名混乱等关键问题，请务必安装此更新！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n **Meow 喵** \r\n\r\nCheck this out，看看这个：\r\n\r\nhttps://gitee.com/one-day-accounting/oh-store\r\n\r\n**More Info 更多说明** \r\n\r\nIn this release, OHOS-home-default-unsigned.hap is the unsigned product targeted at the OpenHarmony OS while HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS NEXT.\r\n\r\n在这个发行版中，OHOS-home-default-unsigned.hap 是针对 OpenHarmony 操作系统的未签名产品，而 HMOS-home-default-unsigned.hap 是针对 HarmonyOS NEXT 的未签名产品。\r\n\r\nIn addition, entry.hap is the auto-signed product targeted at the OpenHarmony OS for extra usage.\r\n\r\n此外，entry.hap 是针对 OpenHarmony 操作系统的自动签名产品，以供额外使用。"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.7.3-beta",
+    "name": "v1.7.3-beta",
+    "date": "2024-12-19T15:16:18Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.7.3-beta",
+    "assets": "app_icon.png,entry.hap,gallery_1.png,gallery_2.png,gallery_3.png,gallery_4.png,HMOS-home-default-unsigned.hap,manifest.json,OHOS-home-default-unsigned.hap",
+    "body": " **Abstract 简述** \r\n\r\nA regular update, bringing Immersive Fullscreen, Cookie management, and more accurate cache size calculation into BrowserCat!\r\nWhat's more, The app can now be set as default browser of system!\r\n\r\n一个常规更新，将沉浸式全屏、曲奇管理和更准确的缓存大小统计带入冲浪喵～\r\n并且并且，现在这个 App 可以被设置为默认浏览器了！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n **Meow 喵** \r\n\r\nCheck this out，看看这个：\r\n\r\nhttps://gitee.com/one-day-accounting/oh-store\r\n\r\n **More Info 更多说明**\r\n\r\nIn this release, OHOS-home-default-unsigned.hap is the unsigned product targeted at the OpenHarmony OS while HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS NEXT.\r\n  \r\n在这个发行版中，OHOS-home-default-unsigned.hap 是针对 OpenHarmony 操作系统的未签名产品，而 HMOS-home-default-unsigned.hap 是针对 HarmonyOS NEXT 的未签名产品。\r\n\r\nIn addition, entry.hap is the auto-signed product targeted at the OpenHarmony OS for extra usage.\r\n\r\n此外，entry.hap 是针对 OpenHarmony 操作系统的自动签名产品，以供额外使用。"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.7.1-beta",
+    "name": "v1.7.1-beta",
+    "date": "2024-12-14T05:16:22Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.7.1-beta",
+    "assets": "app_icon.png,entry.hap,gallery_1.png,gallery_2.png,gallery_3.png,gallery_4.png,HMOS-home-default-unsigned.hap,manifest.json,OHOS-home-default-unsigned.hap",
+    "body": " **Abstract 简述** \r\n\r\nA KEY PATCH. INTRODUCING HISTORY MIGRATION FROM OLD BROWSERCATS.\r\nSo that history records on old BrowserCats would be inherited.\r\n\r\n一个关键的补充更新，提供了历史自动迁移能力，这样老版本冲浪喵上的历史记录会被继承了！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n **Meow 喵** \r\n\r\nCheck this out，看看这个：\r\n\r\nhttps://gitee.com/one-day-accounting/oh-store\r\n\r\n **More Info 更多说明**\r\n\r\nIn this release, OHOS-home-default-unsigned.hap is the unsigned product targeted at the OpenHarmony OS while HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS NEXT.\r\n  \r\n在这个发行版中，OHOS-home-default-unsigned.hap 是针对 OpenHarmony 操作系统的未签名产品，而 HMOS-home-default-unsigned.hap 是针对 HarmonyOS NEXT 的未签名产品。\r\n\r\nIn addition, entry.hap is the auto-signed product targeted at the OpenHarmony OS for extra usage.\r\n\r\n此外，entry.hap 是针对 OpenHarmony 操作系统的自动签名产品，以供额外使用。"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.7.0-beta",
+    "name": "v1.7.0-beta",
+    "date": "2024-12-13T14:08:58Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.7.0-beta",
+    "assets": "app_icon.png,entry.hap,gallery_1.png,gallery_2.png,gallery_3.png,gallery_4.png,HMOS-home-default-unsigned.hap,manifest.json,OHOS-home-default-unsigned.hap",
+    "body": " **Abstract 简述** \r\n\r\n### **SORRY 对不起 ＞︿＜ Liny 承诺这种事情以后不会再发生（但愿……吧）**\r\n\r\nA KEY release of a KEY update, bringing better History system and a few experience optimizations into Browser Cat!\r\nThis version is trying to solve some performance issue of parts of this project, but this requires some deep level modification.\r\nTherefore, the previous History records and last status of opened tabs are not inherited. So sorry for that...!\r\nFixed several bugs and did bunch of code clean up!\r\n\r\n一个关键的发行版更新，将更好的历史管理系统和一些体验优化带入冲浪喵～\r\n这个版本正在尝试优化一些组件的性能问题，但是这需要一些深层的修改。\r\n所以，以前的历史浏览记录和上一次打开的标签页并没有得到继承……对不起！！！\r\n修复了若干个问题、完成了一些代码清理！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n **Meow 喵** \r\n\r\nCheck this out，看看这个：\r\n\r\nhttps://gitee.com/one-day-accounting/oh-store\r\n\r\n **More Info 更多说明**\r\n\r\nIn this release, OHOS-home-default-unsigned.hap is the unsigned product targeted at the OpenHarmony OS while HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS NEXT.\r\n  \r\n在这个发行版中，OHOS-home-default-unsigned.hap 是针对 OpenHarmony 操作系统的未签名产品，而 HMOS-home-default-unsigned.hap 是针对 HarmonyOS NEXT 的未签名产品。\r\n\r\nIn addition, entry.hap is the auto-signed product targeted at the OpenHarmony OS for extra usage.\r\n\r\n此外，entry.hap 是针对 OpenHarmony 操作系统的自动签名产品，以供额外使用。"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.6.4-beta",
+    "name": "v1.6.4-beta",
+    "date": "2024-12-09T14:21:28Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.6.4-beta",
+    "assets": "app_icon.png,entry.hap,gallery_1.png,gallery_2.png,gallery_3.png,gallery_4.png,HMOS-home-default-unsigned.hap,manifest.json,OHOS-home-default-unsigned.hap",
+    "body": " **Abstract 简述** \r\n\r\nA decent release of update, bringing Web Dark Mode, Update History, Credits and a few experience optimizations into Browser Cat!\r\nFixed several bugs and did bunch of code clean up!\r\n\r\n一个体面的发行版更新，将网页深色模式、更新记录、致谢和一些体验优化带入冲浪喵～\r\n修复了若干个问题、完成了一些代码清理！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n **Meow 喵** \r\n\r\nCheck this out，看看这个：\r\n\r\nhttps://gitee.com/one-day-accounting/oh-store\r\n\r\n **More Info 更多说明**\r\n\r\nIn this release, OHOS-home-default-unsigned.hap is the unsigned product targeted at the OpenHarmony OS while HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS NEXT.\r\n  \r\n在这个发行版中，OHOS-home-default-unsigned.hap 是针对 OpenHarmony 操作系统的未签名产品，而 HMOS-home-default-unsigned.hap 是针对 HarmonyOS NEXT 的未签名产品。\r\n\r\nIn addition, entry.hap is the auto-signed product targeted at the OpenHarmony OS for extra usage.\r\n\r\n此外，entry.hap 是针对 OpenHarmony 操作系统的自动签名产品，以供额外使用。"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.6.3-beta",
+    "name": "v1.6.3-beta",
+    "date": "2024-12-05T06:40:53Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.6.3-beta",
+    "assets": "app_icon.png,entry.hap,gallery_1.png,gallery_2.png,gallery_3.png,gallery_4.png,HMOS-home-default-unsigned.hap,manifest.json,OHOS-home-default-unsigned.hap",
+    "body": " **Abstract 简述** \r\n\r\nAn early preview of a major update plan, bringing Storage Management and a few experience optimizations (and some Bugs) into Browser Cat!\r\nFixed several bugs and did bunch of code clean up!\r\n\r\n一个主要更新计划的早期预览，将储存管理和一些体验优化（和一些 Bug）带入冲浪喵～\r\n修复了若干个问题、完成了一些代码清理！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n **Meow 喵** \r\n\r\nCheck this out，看看这个：\r\n\r\nhttps://gitee.com/one-day-accounting/oh-store\r\n\r\n **More Info 更多说明**\r\n\r\nIn this release, OHOS-home-default-unsigned.hap.hap is the unsigned product targeted at the OpenHarmony OS while HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS NEXT.\r\n  \r\n在这个发行版中，OHOS-home-default-unsigned.hap 是针对 OpenHarmony 操作系统的未签名产品，而 HMOS-home-default-unsigned.hap 是针对 HarmonyOS NEXT 的未签名产品。\r\n\r\nIn addition, entry.hap is the auto-signed product targeted at the OpenHarmony OS for extra usage.\r\n\r\n此外，entry.hap 是针对 OpenHarmony 操作系统的自动签名产品，以供额外使用。"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.6.2-beta",
+    "name": "v1.6.2-beta",
+    "date": "2024-12-02T12:40:45Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.6.2-beta",
+    "assets": "app_icon.png,entry.hap,gallery_1.png,gallery_2.png,gallery_3.png,gallery_4.png,HMOS-home-default-unsigned.hap,manifest.json,OHOS-home-default-unsigned.hap",
+    "body": " **Abstract 简述** \r\n\r\nAn early preview of a major update plan, bringing Customizable Theme Colors (and some Bugs) into Browser Cat!\r\nFixed several bugs and did bunch of code clean up!\r\n\r\n一个主要更新计划的早期预览，将自定义主题颜色（和一些 Bug）带入冲浪喵～\r\n修复了若干个问题、完成了一些代码清理！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n **Meow 喵** \r\n\r\nCheck this out，看看这个：\r\n\r\nhttps://gitee.com/one-day-accounting/oh-store\r\n\r\n **More Info 更多说明**\r\n\r\nIn this release, OHOS-home-default-unsigned.hap.hap is the unsigned product targeted at the OpenHarmony OS while HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS NEXT.\r\n  \r\n在这个发行版中，OHOS-home-default-unsigned.hap 是针对 OpenHarmony 操作系统的未签名产品，而 HMOS-home-default-unsigned.hap 是针对 HarmonyOS NEXT 的未签名产品。\r\n\r\nIn addition, entry.hap is the auto-signed product targeted at the OpenHarmony OS for extra usage.\r\n\r\n此外，entry.hap 是针对 OpenHarmony 操作系统的自动签名产品，以供额外使用。"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.6.0-beta",
+    "name": "v1.6.0-beta",
+    "date": "2024-11-17T14:08:16Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.6.0-beta",
+    "assets": "app_icon.png,entry.hap,gallery_1.png,gallery_2.png,gallery_3.png,gallery_4.png,HMOS-home-default-unsigned.hap,manifest.json,OHOS-home-default-unsigned.hap",
+    "body": " **Abstract 简述** \r\n\r\nAn early preview of a major update plan, bringing notice prompts (when an operation fails) and update notes into Browser Cat!\r\nFixed several bugs and did bunch of code clean up!\r\n\r\n一个主要更新计划的早期预览，将（操作失败时的）弹窗提醒和更新日志带入冲浪喵～\r\n修复了若干个问题、完成了一些代码清理！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n **Meow 喵** \r\n\r\nCheck this out，看看这个：\r\n\r\nhttps://gitee.com/one-day-accounting/oh-store\r\n\r\n **More Info 更多说明**\r\n\r\nIn this release, OHOS-home-default-unsigned.hap.hap is the unsigned product targeted at the OpenHarmony OS while HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS NEXT.\r\n  \r\n在这个发行版中，OHOS-home-default-unsigned.hap 是针对 OpenHarmony 操作系统的未签名产品，而 HMOS-home-default-unsigned.hap 是针对 HarmonyOS NEXT 的未签名产品。\r\n\r\nIn addition, entry.hap is the auto-signed product targeted at the OpenHarmony OS for extra usage.\r\n\r\n此外，entry.hap 是针对 OpenHarmony 操作系统的自动签名产品，以供额外使用。"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.5.3-beta",
+    "name": "v1.5.3-beta",
+    "date": "2024-11-17T05:07:02Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.5.3-beta",
+    "assets": "app_icon.png,entry.hap,gallery_1.png,gallery_2.png,gallery_3.png,gallery_4.png,HMOS-home-default-unsigned.hap,manifest.json,OHOS-home-default-unsigned.hap",
+    "body": " **Abstract 简述** \r\n\r\nA major update, bringing better Settings Panel arrangement, better UI for History Panel and Ads Blocker into Browser Cat!\r\nChanged compileSdkVersion for the HarmonyOS product to 13. Fixed several bugs and did bunch of code clean up!\r\n\r\n一个主要更新，将更好的设置面板布局、更好的历史面板 UI 和广告过滤带入冲浪喵～\r\n将 HarmonyOS 的 compileSdkVersion 提升到了 13，修复了若干个问题、完成了一些代码清理！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n **Meow 喵** \r\n\r\nCheck this out，看看这个：\r\n\r\nhttps://gitee.com/one-day-accounting/oh-store\r\n\r\n **More Info 更多说明**\r\n\r\nIn this release, OHOS-home-default-unsigned.hap.hap is the unsigned product targeted at the OpenHarmony OS while HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS NEXT.\r\n  \r\n在这个发行版中，OHOS-home-default-unsigned.hap 是针对 OpenHarmony 操作系统的未签名产品，而 HMOS-home-default-unsigned.hap 是针对 HarmonyOS NEXT 的未签名产品。\r\n\r\nIn addition, entry.hap is the auto-signed product targeted at the OpenHarmony OS for extra usage.\r\n\r\n此外，entry.hap 是针对 OpenHarmony 操作系统的自动签名产品，以供额外使用。"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.5.0-beta",
+    "name": "v1.5.0-beta",
+    "date": "2024-10-29T07:52:45Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.5.0-beta",
+    "assets": "app_icon.png,entry.hap,gallery_1.png,gallery_2.png,gallery_3.png,gallery_4.png,HMOS-home-default-unsigned.hap,manifest.json,OHOS-home-default-unsigned.hap",
+    "body": " **Abstract 简述** \r\n\r\nA major update, bringing Horizontal Tabs Panel and links / text dropping panel (Scratching Board!) into Browser Cat!\r\nAdded entry to move a bookmark or folder to another position, fixed several bugs and did bunch of code clean up!\r\n\r\n一个主要更新，将横排标签页面板和拖放面板（猫抓板！）带入冲浪喵～\r\n增加了移动书签／文件夹的入口，并且修复了若干个问题、完成了一些代码清理！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n **Meow 喵** \r\n\r\nCheck this out，看看这个：\r\n\r\nhttps://gitee.com/one-day-accounting/oh-store\r\n\r\n **More Info 更多说明**\r\n\r\nIn this release, OHOS-home-default-unsigned.hap.hap is the unsigned product targeted at the OpenHarmony OS while HMOS-home-default-unsigned.hap is the unsigned product targeted at HarmonyOS NEXT.\r\n  \r\n在这个发行版中，OHOS-home-default-unsigned.hap 是针对 OpenHarmony 操作系统的未签名产品，而 HMOS-home-default-unsigned.hap 是针对 HarmonyOS NEXT 的未签名产品。\r\n\r\nIn addition, entry.hap is the auto-signed product targeted at the OpenHarmony OS for extra usage.\r\n\r\n此外，entry.hap 是针对 OpenHarmony 操作系统的自动签名产品，以供额外使用。"
+  },
+  {
+    "repo": "awaLiny2333/LinysBrowser_NEXT",
+    "tag": "v1.4.0-beta",
+    "name": "v1.4.0-beta",
+    "date": "2024-10-08T14:21:07Z",
+    "url": "https://github.com/awaLiny2333/LinysBrowser_NEXT/releases/tag/v1.4.0-beta",
+    "assets": "app_icon.png,entry.hap,gallery_1.png,gallery_2.png,gallery_3.png,gallery_4.png,manifest.json",
+    "body": "**Abstract 简述**\r\n\r\nThe first release of Browser Cat! \r\nFinished vertical tabs, bookmarks management, history records, in web downloads, keyword typing suggestions, custom UA, custom search engine, and some many animations!\r\n\r\n冲浪喵的第一个发行版本！\r\n完成了垂直标签页、书签管理、历史记录、网页内下载、搜索关键词联想、自定义UA、自定义搜索引擎，和很多动效！\r\n\r\nBut this release will still be marked as pre-release for its incomplete and unreported potential issues.\r\n\r\n但是这个发行版本仍然被标注为“预发布”，因为它尚未完成，并且可能含有未被报告的潜在问题。\r\n\r\n**Meow 喵**\r\n\r\nCheck this out，看看这个：\r\n\r\nhttps://gitee.com/one-day-accounting/oh-store"
+  },
+  {
+    "repo": "xiaobaigroup/ClashBox",
+    "tag": "1.7.4",
+    "name": "ClashBox LTS (V1)",
+    "date": "2026-04-02T14:50:20Z",
+    "url": "https://github.com/xiaobaigroup/ClashBox/releases/tag/1.7.4",
+    "assets": "ClashBox_LTS_V1_unsigned.hap",
+    "body": "欸嘿，一年一度的(也许)ClashBox LTS 版上线咯"
+  },
+  {
+    "repo": "xiaobaigroup/ClashBox",
+    "tag": "1.5.1",
+    "name": "ClashNEXT LTS-1.5.1",
+    "date": "2025-07-08T09:05:45Z",
+    "url": "https://github.com/xiaobaigroup/ClashBox/releases/tag/1.5.1",
+    "assets": "ClashNEXT-LTS-1.5.1.hap",
+    "body": "这是第一个ClashNEXT LTS（长期支持）版本，本为庆祝小白工坊成立一周年而生 ~~（但事实是我那段时间忘了发布这个版本了）~~ ，我们后续也许会每年发布一个LTS版本的功能更新\r\n\r\n这也许是最后一个以ClashNEXT的名称及Logo发布的ClashNEXT功能性更新，由于AppGallery审核原因我们只能抛弃“ClashNEXT”及其图标，后续LTS版本可能也会更名为ClashBox LTS"
+  },
+  {
+    "repo": "xiaobaigroup/ClashBox",
+    "tag": "1.4.7",
+    "name": "ClashBox-1.4.7",
+    "date": "2025-05-22T12:36:34Z",
+    "url": "https://github.com/xiaobaigroup/ClashBox/releases/tag/1.4.7",
+    "assets": "ClashBox-1.4.7.hap",
+    "body": "此应用已经上架鸿蒙海外市场，后续更新将等鸿蒙海外市场开放后，大家后续在市场更新，此仓库基本不会再提供hap包了\r\nVPN回收严重的用户，直接打开内核前台模式并一定要配合模拟后台功能进行使用，这样可以极大缓解vpn回收问题，此问题是华为系统原因，不用上报给我们\r\n1.4.7\r\n1.默认打开兼容模式\r\n2.继续修复部分机型ui显示问题\r\n1.4.6更新日志\r\n1.修复平板自由多窗部分尺寸tabs偏移问题\r\n2.修复部分尺寸布局问题\r\n1.4.5更新日志\r\n1.新增主题颜色全面覆盖\r\n2.修复兼容模式数据格式不对导致无法启动问题\r\n3.画中画窗口改对应样式\r\n4.修改底部tab选中效果为上升效果\r\n5.去除清除配置数据时的重复配置选中\r\n6.修复配置崩溃问题\r\n7.修复配置无法清理问题\r\n8.修复设备识别问题\r\n9.添加常见问题提示\r\n10.修复部分尺寸页面布局错乱问题"
+  },
+  {
+    "repo": "xiaobaigroup/ClashBox",
+    "tag": "1.3.3",
+    "name": "ClashNEXTbeta-1.3.3",
+    "date": "2025-04-27T09:25:02Z",
+    "url": "https://github.com/xiaobaigroup/ClashBox/releases/tag/1.3.3",
+    "assets": "ClashNEXT-1.3.3.hap",
+    "body": "1.更新FLclash内核为最新版\r\n2.支持ipv6代理节点\r\n3.支持anytls代理节点\r\n4.修改配置导入错误提示，更加明了\r\n5.修复订阅地址编辑后没生效问题\r\n6.修复测速后timeout排序最前的问题\r\n7.优化配置下载逻辑时间\r\n8.彻底移除META旧版内核\r\n9.资源界面添加全部刷新功能，并添加下拉全部刷新功能\r\n10.修改部分系统问题提示语\r\n11.提前完善PUra x外屏适配并优化对应效果（等后续开放白名单后才能体验到）\r\n12.设置新增系统回收计数\r\n13.移除配置页自动刷新功能，并添加下拉全部刷新功能\r\n14.内核部分新增FLclash前台模式（切换小窗模式会自动重启，并且同时会自动开启模拟后台的画中画功能，可以自行去模拟后台更改成定位，看个人情况）\r\n15.修复代理页单选框显示异常问题\r\n更新方式，卸载旧版，安装新版"
+  },
+  {
+    "repo": "xiaobaigroup/ClashBox",
+    "tag": "1.3.0",
+    "name": "ClashNEXTbeta-1.3.0",
+    "date": "2025-04-22T00:50:00Z",
+    "url": "https://github.com/xiaobaigroup/ClashBox/releases/tag/1.3.0",
+    "assets": "ClashNEXT-1.3.0.hap",
+    "body": "1.使用新的ipc\r\n2.修复go和js通信崩溃问题（软件部分的崩溃已经修复，部分个人系统杀vpn进程目前无解，等华为后续更新系统）\r\n3.修复兼容模式无法使用问题（部分机场无法代理出境易或卓易通环境应用的请到复写-网络里面打开兼容模式，并一定要重启ClashNEXT应用）\r\n4.动画速度设置改为常驻选项\r\n5.连接和请求默认关闭数据显示状态\r\n6.新增日志功能\r\n7.新增仅统计代理流量功能，并默认打开（复写-基础-仅统计代理流量）\r\n8.修复配置订阅使用流量不更新的问题\r\n9.其他一些使用优化\r\n强烈推荐使用过程开启模拟后台，来避免被系统关闭进程。\r\n **安装方式需要卸载旧版，再安装新版，请注意复写里面的所有功能进行更改后一定要重启应用**\r\n目前团队已经入驻爱发电，对我们项目支持的朋友可以到爱发电团队主页支持 https://afdian.com/a/Clashnext或者直接搜索船长347"
+  },
+  {
+    "repo": "xiaobaigroup/ClashBox",
+    "tag": "1.2.7",
+    "name": "ClashNEXTbeta-1.2.7",
+    "date": "2025-03-25T01:48:14Z",
+    "url": "https://github.com/xiaobaigroup/ClashBox/releases/tag/1.2.7",
+    "assets": "ClashNEXTBeta-1.2.7.hap",
+    "body": "1.修复内存泄漏问题\r\n2.增加后续更新显示更新日志功能\r\n3.ua新增clashmeta\r\n4.修复大量不支持的节点协议\r\n5.修改默认ua为clashmeta\r\n6.修改常见问题页文本显示长度\r\n7.修复配置自动更新时间单位无法保存问题\r\n\r\n已知bug：1.部分配置会报401错误，2.部分机场代理容器环境，3.部分机器核心崩溃严重，这3个bug将会在4月中下旬解决\r\n"
+  },
+  {
+    "repo": "xiaobaigroup/ClashBox",
+    "tag": "1.2.4",
+    "name": "ClashNEXTBeta-1.2.4",
+    "date": "2025-03-08T00:03:28Z",
+    "url": "https://github.com/xiaobaigroup/ClashBox/releases/tag/1.2.4",
+    "assets": "ClashNEXT1.2.4.hap",
+    "body": "\r\n1.修复代理排序不能即时刷新ui的问题\r\n2.添加向下api兼容，最低兼容到api12\r\n3.常见问题添加新转换订阅链接地址\r\n4.修复代理页列表分组布局底部拉不上来问题\r\n5.新增兼容模式尝试解决部分机场无法访问容器环境的问题（不一定有效）\r\n6.修复主页流量统计卡片弹窗，在折叠屏上宽度限制问题\r\n7.修复关闭模糊后，更多页高度限制显示问题\r\n8.修改配置下载逻辑\r\n9.修复分流模式切换，代理页ui不及时刷新问题\r\n\r\n更新方式建议卸载旧版，安装新版。部分机器核心崩溃严重的提示VPN被系统回收的，请多次点击版本号打开实验功能，把动画效果和模糊都关闭（问题正在排查，这样做会减少崩溃几率）"
+  },
+  {
+    "repo": "xiaobaigroup/ClashBox",
+    "tag": "1.2.3",
+    "name": "ClashNEXTbeta-1.2.3",
+    "date": "2025-02-23T09:37:12Z",
+    "url": "https://github.com/xiaobaigroup/ClashBox/releases/tag/1.2.3",
+    "assets": "ClashNEXTbeta-1.2.3.hap",
+    "body": "ClashNEXT首个公测版，使用前请仔细阅读免责声明和常见问题。\r\n鸿蒙首个基于navigation框架重新编译的Clash，手机、平板、折叠屏全线适配\r\n1.采用安卓上好评的flclash的内核进行移植，功能基本对其flclash的特性，稳定可靠\r\n2.炫酷的界面，各种醒目提示，小白也能轻松上手\r\n3.流畅的动画效果，动态模糊等\r\n4.内置核心恢复功能，开启模拟后台后，如果遇到系统杀进程会后台重新恢复核心进程，保持连接的稳定性\r\n5.具体内容大家自行体验"
+  },
+  {
+    "repo": "iamhyc/Aigis",
+    "tag": "v1.0.0",
+    "name": "Release v1.0.0",
+    "date": "2024-12-26T14:41:00Z",
+    "url": "https://github.com/iamhyc/Aigis/releases/tag/v1.0.0",
+    "assets": "entry-default-unsigned.hap",
+    "body": "本次版本更新及修复如下内容：\r\n\r\n- **新增**\r\n  - **设置▸视图模式**：支持改变首页条目密度\r\n  - **设置▸导入&导出**：支持 Aegis验证器 格式加密文件导入导出\r\n- **修复**\r\n  - 导出文件存储位置为云盘时，文件被占用而无法上传的问题\r\n\r\n----\r\n\r\nThis version updates and fixes the following:\r\n- **Updates**\r\n  - **Settings▸View Mode**: support change the density of main page items\r\n  - **Settings▸Import & Export**: support Aegis Authenticator encrypted file format import & export\r\n- **Fixes**\r\n  - The problem when the exported file to be stored in cloud drive, it is occupied and could not be uploaded."
+  },
+  {
+    "repo": "iamhyc/Aigis",
+    "tag": "v0.8.0",
+    "name": "Release v0.8.0",
+    "date": "2024-12-22T11:58:32Z",
+    "url": "https://github.com/iamhyc/Aigis/releases/tag/v0.8.0",
+    "assets": "entry-default-unsigned.hap",
+    "body": "本次版本更新及修复如下内容：\r\n\r\n- **新增内容**\r\n  - 关键内容变更后提醒备份\r\n  - 标题菜单快捷添加静态卡片到桌面\r\n  - 当主密钥存在时，允许禁用屏幕安全（隐私窗口保护）\r\n\r\n----\r\n\r\nThis version updates and fixes the following:\r\n- **Updates**\r\n  - Alerts to backup after key content changes\r\n  - Title menu shortcut to add static cards to desktop\r\n  - Allow disabling screen security (privacy window protection) when master key is present"
+  },
+  {
+    "repo": "iamhyc/Aigis",
+    "tag": "v0.7.0",
+    "name": "Release v0.7.0",
+    "date": "2024-12-07T05:58:00Z",
+    "url": "https://github.com/iamhyc/Aigis/releases/tag/v0.7.0",
+    "assets": "Aigis-unsigned.zip",
+    "body": "本次版本更新及修复如下内容：\r\n\r\n- **新增内容**\r\n  - 编辑页面支持条目分享（仅当未设置主密钥时）\r\n  - 编辑页面支持添加本地图标（小于5KB）\r\n\r\n----\r\n\r\nThis version updates and fixes the following:\r\n- **Updates**\r\n  - Edit page supports item sharing (only when master key not set)\r\n  - Edit page support for adding local icons (less than 5KB)"
+  },
+  {
+    "repo": "iamhyc/Aigis",
+    "tag": "v0.6.0",
+    "name": "v0.6.0",
+    "date": "2024-11-25T13:47:03Z",
+    "url": "https://github.com/iamhyc/Aigis/releases/tag/v0.6.0",
+    "assets": "Aigis-unsigned.zip",
+    "body": "本次版本更新及修复如下内容：\r\n\r\n- 变更内容\r\n  - 优化设置项描述文字\r\n  - 编辑页面默认折叠高级设置\r\n  - \"置顶\" 替换为 \"收藏\" 操作\r\n\r\n- 新增内容\r\n  - 支持 \"otpauth-migration\" 内容扫码导入\r\n  - 内置 GitCode 图标\r\n  - 编辑页面支持添加备注\r\n  - 支持多行URI解析（仅\"otpauth\" 链接）\r\n  - 设置可以用预览下一个令牌\r\n  - 主页面条目按 字母序 升降排序\r\n  - 主页面条目拖拽排序\r\n  - 主密钥周期提醒避免遗忘\r\n\r\n----\r\n\r\nThis version updates and fixes the following:\r\n- Changes\r\n  - Optimized description text for settings items\r\n  - Default collapse of advanced settings on edit page\r\n  - Replace \"Move-to-Top\" with \"Favorite\" action\r\n\r\n- Updates\r\n  - Support Google Authenticator export QR Code\r\n  - Edit page support for adding notes\r\n  - Preview of next token in settings\r\n  - Support entries alphabetically sorting\r\n  - Support entries drag-and-drop sorting\r\n  - Periodic master password prompt"
+  },
+  {
+    "repo": "HarmonyOS-Next/interview-handbook-project",
+    "tag": "v0.8.0",
+    "name": "v0.8.0",
+    "date": "2024-07-05T10:07:02Z",
+    "url": "https://github.com/HarmonyOS-Next/interview-handbook-project/releases/tag/v0.8.0",
+    "assets": "",
+    "body": "本版本是面试通基础版本，非创新赛全部功能"
+  },
+  {
+    "repo": "niuhuan/copi-ohos",
+    "tag": "v0.0.6",
+    "name": "v0.0.6",
+    "date": "2025-06-23T03:40:43Z",
+    "url": "https://github.com/niuhuan/copi-ohos/releases/tag/v0.0.6",
+    "assets": "entry-default-unsigned.hap",
+    "body": "\r\n官方已经安全加固，项目似了\r\n\r\n## 其他项目\r\n\r\n  | 限制级 | 项目 | URL |\r\n  | --- | --- | --- |\r\n  | R18 | 哔佧漫画 | [pikapika](https://github.com/ComicSparks/pikapika) |\r\n  | R18 | 禁漫天堂| [jasmine](https://github.com/ComicSparks/jasmine) |\r\n  | R18 | 绅氏漫画 | [wax](https://github.com/ComicSparks/wax) |\r\n  | R18 | nhentai | [nhentai](https://github.com/ComicSparks/nhentai-cross) |\r\n  | R18/Option | PIXIV | [pansy](https://github.com/niuhuan/pansy) |\r\n  | PG12 | 文库8 | [wild](https://github.com/niuhuan/wild) |\r\n\r\n"
+  },
+  {
+    "repo": "niuhuan/copi-ohos",
+    "tag": "v0.0.5",
+    "name": "v0.0.5",
+    "date": "2025-06-09T05:11:36Z",
+    "url": "https://github.com/niuhuan/copi-ohos/releases/tag/v0.0.5",
+    "assets": "entry-default-unsigned.hap",
+    "body": "v0.0.5"
+  },
+  {
+    "repo": "niuhuan/copi-ohos",
+    "tag": "v0.0.4",
+    "name": "",
+    "date": "2025-05-23T10:54:00Z",
+    "url": "https://github.com/niuhuan/copi-ohos/releases/tag/v0.0.4",
+    "assets": "entry-default-unsigned.hap",
+    "body": "Release v0.0.4"
+  },
+  {
+    "repo": "niuhuan/copi-ohos",
+    "tag": "v0.0.3",
+    "name": "",
+    "date": "2025-04-23T09:56:27Z",
+    "url": "https://github.com/niuhuan/copi-ohos/releases/tag/v0.0.3",
+    "assets": "entry-default-unsigned.hap",
+    "body": "Release v0.0.3"
+  },
+  {
+    "repo": "niuhuan/copi-ohos",
+    "tag": "v0.0.2",
+    "name": "v0.0.2",
+    "date": "2024-12-15T14:57:51Z",
+    "url": "https://github.com/niuhuan/copi-ohos/releases/tag/v0.0.2",
+    "assets": "entry-default-unsigned.hap",
+    "body": ""
+  },
+  {
+    "repo": "niuhuan/copi-ohos",
+    "tag": "v0.0.1",
+    "name": "v0.0.1",
+    "date": "2024-12-15T10:17:46Z",
+    "url": "https://github.com/niuhuan/copi-ohos/releases/tag/v0.0.1",
+    "assets": "entry-default-unsigned.hap",
+    "body": "v0.0.1"
+  },
+  {
+    "repo": "iHongRen/SandboxFinder",
+    "tag": "v2.0.0",
+    "name": "v2.0.0",
+    "date": "2026-05-09T12:01:28Z",
+    "url": "https://github.com/iHongRen/SandboxFinder/releases/tag/v2.0.0",
+    "assets": "",
+    "body": "**Full Changelog**: https://github.com/iHongRen/SandboxFinder/compare/v1.0.5...v2.0.0\r\n\r\n- 重构**：底层 HTTP 服务器由自实现的 TCP Socket 替换为 `@cxy/webserver`，路由、中间件、静态文件服务全面升级\r\n- **新增**：`run()` 参数改为配置对象 `SandboxFinderOptions`，支持 `port`、`address`、`rootDir`、`context`、`showSidebar`、`showAppInfo`、`showAbout` 等字段，所有字段均可选\r\n- **新增**：`rootDir` 配置项，支持指定根目录，只暴露特定沙箱路径（如 `filesDir`、下载目录等），前端路径显示截断为相对路径\r\n- **新增**：`showSidebar` / `showAppInfo` / `showAbout` 配置项，支持控制 Web 界面侧边栏及各区块的显示\r\n- **新增**：`address` 配置项，支持自定义监听地址\r\n- **优化**：路径安全校验，防止路径穿越访问 `rootDir` 之外的目录"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "2.7.1",
+    "name": "2.7.1",
+    "date": "2026-05-27T07:51:37Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/2.7.1",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/2.7.0-1...2.7.1\r\n\r\n- 添加删除确认弹窗\r\n- 调整输入页面样式，提升分屏体验\r\n- 兼容 API 24"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "2.7.0-1",
+    "name": "2.7.0-1",
+    "date": "2026-05-18T03:36:02Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/2.7.0-1",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/2.7.0...2.7.0-1\r\n\r\n- 修复导入未弹出确认弹窗"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "2.7.0",
+    "name": "2.7.0",
+    "date": "2026-05-18T03:20:12Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/2.7.0",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/2.6.0...2.7.0\r\n\r\n- 添加功能说明\r\n- 添加网络信息页面\r\n  - 显示设备基本网络信息、IPv4 信息、IPv6 信息和默认网络信息"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "2.6.0",
+    "name": "2.6.0",
+    "date": "2026-05-06T11:38:31Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/2.6.0",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "- 支持手动设置颜色模式\r\n- 支持清空所有设备\r\n- 调整页面样式\r\n- 调整高级选项箭头方向\r\n- 帮助页面按钮移动至主页菜单"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "2.5.0",
+    "name": "2.5.0",
+    "date": "2026-04-26T03:18:29Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/2.5.0",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "从旧版升级时需重装，可先导出备份，升级后导入\r\n\r\n- 支持手动指定目标地址（IPv4、IPv6 或域名）和目标端口\r\n  - 如果不手动设置地址，会默认按照旧版逻辑（即向广播地址）发送数据包\r\n- 优化主页、添加、编辑页面的布局\r\n  - 调整主页设备列表的位置和大小\r\n  - 调整添加、编辑页面输入组件的样式、大小和位置\r\n  - 删除广播地址显示栏\r\n- 重做帮助页面，丰富信息\r\n- 代码优化"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "2.4.0",
+    "name": "2.4.0",
+    "date": "2026-04-21T17:37:31Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/2.4.0",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "- API 版本升级至 23\r\n  - 不再兼容 API 22 及以下版本\r\n- 适配新版导航组件和沉浸光感"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "2.3.0",
+    "name": "2.3.0",
+    "date": "2026-02-03T03:02:40Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/2.3.0",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/2.2.1...2.3.0\r\n\r\n- 添加多设备卡片"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "2.2.1",
+    "name": "2.2.1",
+    "date": "2026-01-24T19:32:38Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/2.2.1",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/2.2.0...2.2.1\r\n\r\n- 优化发送失败时的错误提示"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "2.2.0",
+    "name": "2.2.0",
+    "date": "2026-01-22T09:21:29Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/2.2.0",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/2.1.2...2.2.0\r\n\r\n- 最低 SDK 版本更新为 6.0.0 (API 20)，目标 SDK 版本更新为 6.0.2 (API 22)\r\n  - 不再兼容鸿蒙 5 (API <= 19)"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "2.1.2",
+    "name": "2.1.2",
+    "date": "2026-01-20T08:39:02Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/2.1.2",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/2.1.1...2.1.2\r\n\r\n- 添加卡片振动"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "2.1.1",
+    "name": "2.1.1",
+    "date": "2026-01-01T23:53:59Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/2.1.1",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/2.1.0...2.1.1\r\n\r\n- 使用应用上下文初始化数据库和首选项\r\n  - 旧版本升级建议先导出备份，升级后恢复\r\n  - 建议卸载重装\r\n- 修复重启后卡片初始化异常"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "2.1.0",
+    "name": "2.1.0",
+    "date": "2026-01-01T08:00:08Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/2.1.0",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/2.0.2...2.1.0\r\n\r\n- 支持卡片\r\n![IMG_20260101_123111](https://github.com/user-attachments/assets/c06727f8-4656-4364-8be1-bbe991923f5d)\r\n"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "2.0.2",
+    "name": "2.0.2",
+    "date": "2025-12-17T08:28:50Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/2.0.2",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/2.0.1...2.0.2\r\n\r\n- 添加应用图标长按快捷方式\r\n  <img width=\"443\" height=\"226\" alt=\"新建项目\" src=\"https://github.com/user-attachments/assets/190ec7ac-9a84-4abd-b764-c79de981e0a4\" />\r\n- 改进菜单图标\r\n  <img width=\"233\" height=\"55\" alt=\"新建项目 (1)\" src=\"https://github.com/user-attachments/assets/2ffa5684-6dc3-4170-8082-79159e29358d\" />\r\n\r\n"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "2.0.1",
+    "name": "2.0.1",
+    "date": "2025-12-09T03:20:05Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/2.0.1",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/2.0.0...2.0.1\r\n\r\n- 更新 App 图标"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "2.0.0",
+    "name": "2.0.0",
+    "date": "2025-12-07T01:25:50Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/2.0.0",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/1.3.6...2.0.0\r\n\r\n## 重大变更\r\n- 大量代码重构\r\n  - **因表结构变动，旧版需卸载重装（可以使用旧版导出备份，然后在新版恢复，建议恢复后重新导出新版备份）**\r\n  - 由 ComponentV1 切换至 ComponentV2\r\n\r\n## 新增\r\n- 添加拖拽排序\r\n- 添加网络状态监听\r\n  - 现在如果执行涉及网络变动的操作（如关闭设备 Wi-Fi），广播地址会自动刷新，不需要手动点击刷新按钮\r\n\r\n## 优化\r\n- 优化软键盘避让\r\n- 优化备份文件结构\r\n- 优化主界面设备条目布局\r\n- 修改菜单栏图标\r\n- 丰富界面提示"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "1.3.6",
+    "name": "1.3.6",
+    "date": "2025-11-22T10:20:33Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/1.3.6",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/1.3.5...1.3.6\r\n\r\n- 目标 API 版本升级至 6.0.1(21)"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "1.3.5-1",
+    "name": "1.3.5-1",
+    "date": "2025-11-20T03:31:15Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/1.3.5-1",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/1.3.5...1.3.5-1\r\n\r\n- 显示版本号"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "1.3.5",
+    "name": "1.3.5",
+    "date": "2025-11-17T02:54:54Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/1.3.5",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/1.3.4...1.3.5\r\n\r\n- 添加唤醒按钮振动"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "1.3.4-1",
+    "name": "1.3.4-1",
+    "date": "2025-11-08T00:15:30Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/1.3.4-1",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/1.3.4...1.3.4-1\r\n\r\n- 改进 Toast 弹窗低版本 API 兼容性"
+  },
+  {
+    "repo": "azhuge233/Wake-HarmonyOS",
+    "tag": "1.3.4",
+    "name": "1.3.4",
+    "date": "2025-11-07T23:57:26Z",
+    "url": "https://github.com/azhuge233/Wake-HarmonyOS/releases/tag/1.3.4",
+    "assets": "Wake-default-unsigned.hap",
+    "body": "**Full Changelog**: https://github.com/azhuge233/Wake-HarmonyOS/compare/1.3.3...1.3.4\r\n\r\n- 目标 API 版本升级至 6.0.0(20)\r\n- 删除图标资源"
+  },
+  {
+    "repo": "yabi-zzh/simple-live-ohos",
+    "tag": "v2.0.2",
+    "name": "",
+    "date": "2026-04-24T05:17:19Z",
+    "url": "https://github.com/yabi-zzh/simple-live-ohos/releases/tag/v2.0.2",
+    "assets": "simple-live-ohos-v2.0.2.hap",
+    "body": "## 本次发布为跨大版本更新，汇总了近期的大量功能新增与体验打磨，全面增强了多平台观看体验与多端适配表现。\r\n\r\n### 新增功能\r\n\r\n- 新增快手与网易CC直播支持，并提升抖音直播搜索与验证稳定性\r\n- 新增 WebDAV 云端同步功能，支持个人收藏数据的安全备份与恢复\r\n- 支持B站网页与扫码等多种免密登录方式，登录后展示真实账号头像\r\n- 新增直播频道长按拖拽排序和隐藏屏蔽功能\r\n- “我的”页面全新升级，增加数据统计看板与独立身份名片\r\n- 关注列表新增标签分组管理与高级状态过滤功能\r\n- 搜索结果页新增显示主播个性签名与粉丝数信息\r\n- 直播间播放面板新增定时关闭选项\r\n- 首页和关注列表支持左右滑动切换以及网格视图自由切换\r\n- 新增“双击返回彻底退出”防误触机制，并支持记忆全局弹幕开关状态\r\n\r\n### 问题修复\r\n\r\n- 修复下拉通知栏或应用短暂失去焦点时，直播间会意外暂停的问题\r\n- 修复抖音部分分类无法加载以及弹幕偶尔断开连接的问题\r\n- 修复B站画质菜单异常，恢复多清晰度切换功能\r\n- 修复进入直播间时偶尔闪烁黑屏以及小概率没有声音的问题\r\n- 修复频繁切换横竖屏或更改清晰度时画面偶发卡死的问题\r\n- 修复全屏播放时画面撕裂以及顶部出现双重空白的问题\r\n- 修复底部黑色提示弹窗显示时，无法点击下方导航栏的问题\r\n- 修复平板设备下首页底栏间距过大及部分标签文字看不见的问题\r\n\r\n### 体验优化\r\n\r\n- 应用桌面名称正式更新为“聚合直播”，并重绘了更生动的启动页动画\r\n- 告别进直播间的白屏等待，实现点开即播的高斯模糊平滑过渡\r\n- 优化底层网络加载机制，大幅提升多平台分类与关注列表的加载速度\r\n- 全屏体验升级，智能隐藏底部小白条，并统一了横竖屏的控制按钮顺序\r\n- 全局优化平板宽屏排版，改善侧边导航栏宽度、封面尺寸与留白视觉细节\r\n- 翻新全站视觉风格，所有卡片与弹窗更加现代美观，统一替换为胶囊样式提示窗\r\n- 设置页面重新分类整理，播放、弹幕或外观选项拥有独立的专属页面\r\n- 增加渲染隔离机制解决长列表滑动掉帧现象，并压缩安装包体积"
+  },
+  {
+    "repo": "yabi-zzh/simple-live-ohos",
+    "tag": "v1.0.3",
+    "name": "v1.0.3",
+    "date": "2026-02-24T11:54:09Z",
+    "url": "https://github.com/yabi-zzh/simple-live-ohos/releases/tag/v1.0.3",
+    "assets": "simple-live-ohos-v1.0.3.hap",
+    "body": "### 问题修复\r\n\r\n- 修复后台继续播放声音设置不生效的问题\r\n- 修复 release 版本启动后视频无法播放的问题\r\n- 修复进入直播间封面消失后短暂黑屏的问题\r\n- 修复等待视频加载时不显示加载转圈的问题\r\n\r\n### 体验优化\r\n\r\n- 优化后台回前台视频恢复速度\r\n- 优化进入直播间时封面到画面的过渡体验\r\n\r\n### 其他\r\n\r\n- 清理非 OHOS 平台冗余代码及库文件，减小仓库体积和 HAP 包大小"
+  },
+  {
+    "repo": "yabi-zzh/simple-live-ohos",
+    "tag": "v1.0.2",
+    "name": "v1.0.2",
+    "date": "2026-02-24T03:19:38Z",
+    "url": "https://github.com/yabi-zzh/simple-live-ohos/releases/tag/v1.0.2",
+    "assets": "simple-live-ohos-v1.0.2.hap",
+    "body": "### 新功能\r\n\r\n- 适配平板及 2in1 设备布局，宽屏使用 NavigationRail 侧边导航\r\n- 直播间宽屏分栏模式，视频与聊天区左右并排显示\r\n- 新增后台播放模式设置（继续播放 / 静音保持连接 / 暂停）\r\n- 新增硬件解码开关\r\n- 新增进入直播间自动全屏选项\r\n- 新增播放器缓冲区大小设置\r\n- 新增定时关闭直播间功能\r\n- 弹幕设置新增描边宽度和字体粗细调节\r\n- 新增聊天区文字大小设置\r\n\r\n### 问题修复\r\n\r\n- 修复房间卡片底部溢出 1 像素的布局问题\r\n\r\n### 体验优化\r\n\r\n- 响应式网格布局，根据屏幕宽度自动调整列数\r\n- BottomSheet 在宽屏上限制最大宽度，避免过度拉伸"
+  },
+  {
+    "repo": "yabi-zzh/simple-live-ohos",
+    "tag": "v1.0.1",
+    "name": "v1.0.1",
+    "date": "2026-02-23T10:50:41Z",
+    "url": "https://github.com/yabi-zzh/simple-live-ohos/releases/tag/v1.0.1",
+    "assets": "simple-live-ohos-unsigned.hap",
+    "body": "### 新功能\r\n\r\n- 支持后台播放，直播间切到后台后自动维持播放\r\n- 接入系统播控中心，锁屏界面可查看当前直播信息\r\n\r\n### 问题修复\r\n\r\n- 修复进入直播间后弹幕无法显示或断开不重连的问题\r\n- 修复部分情况下弹幕连接重复导致消息刷屏的问题\r\n- 修复斗鱼、抖音平台偶尔加载失败需要手动重试的问题\r\n\r\n### 体验优化\r\n\r\n- 优化主题切换动画，切换深色/浅色模式不再闪烁卡顿\r\n- 优化斗鱼直播间打开速度"
+  },
+  {
+    "repo": "yabi-zzh/simple-live-ohos",
+    "tag": "v1.0.0",
+    "name": "v1.0.0",
+    "date": "2026-02-22T11:55:15Z",
+    "url": "https://github.com/yabi-zzh/simple-live-ohos/releases/tag/v1.0.0",
+    "assets": "simple-live-ohos-unsigned.hap",
+    "body": "基于 [simple-live](https://github.com/xiaoyaocz/simple-live) 的 HarmonyOS NEXT 移植版本，使用 flutter_ohos 3.27.4 框架开发。                                                         \r\n  ### 支持平台                                                                                                                                                                                                                                                                                                                                                          \r\n  - 哔哩哔哩直播                                                                                                                                                                    \r\n  - 斗鱼直播\r\n  - 虎牙直播\r\n  - 抖音直播\r\n\r\n  ### 已实现功能\r\n\r\n  - 首页直播列表\r\n  - 分类浏览\r\n  - 搜索功能\r\n  - 直播间页面（视频播放 + 弹幕渲染）\r\n  - 收藏管理\r\n  - 历史记录\r\n  - 个人中心\r\n\r\n  ### 环境要求\r\n\r\n  - HarmonyOS NEXT（兼容 API 12+，目标 API 22）\r\n  - 设备架构：arm64-v8a\r\n\r\n  ### 已知问题\r\n\r\n  - Vulkan 渲染偶现 `Failed to SetPresentInfo` 警告，不影响功能\r\n  - 部分直播平台 API 可能需要进一步适配\r\n  - 首次启动图片加载较慢"
+  },
+  {
+    "repo": "popsiclelmlm/Hey",
+    "tag": "v1.1.0",
+    "name": "Hey v1.1.0",
+    "date": "2026-06-05T12:12:40Z",
+    "url": "https://github.com/popsiclelmlm/Hey/releases/tag/v1.1.0",
+    "assets": "entry-default-signed.hap",
+    "body": "## Hey v1.1.0\n\n### 界面焕新\n- 全部页面重做为 iOS 风格分组列表（首页、设置、订阅、路由、分应用、资源、扫码、节点编辑、关于、日志等）\n- 首页改为底部 Tab 栏 + 可左右滑动的节点列表\n- 全新 App 图标：暖橙纸飞机，符合鸿蒙 layered icon 规范\n\n### 新功能\n- 分应用代理：白/黑名单模式、预设常用应用、手动添加包名\n- 资源管理：geoip/geosite 下载、自定义规则 URL、备份与还原\n- 扫码升级为 ScanKit，支持剪贴板一键导入\n- 支持 8 种协议手动配置与解析（vless / vmess / trojan / ss / socks / http / wireguard / hysteria2）\n- 订阅支持重复分组（唯一 ID）\n\n### 维护与合规\n- 项目改用 GPL-3.0 开源协议，补充第三方组件声明（Xray-core MPL-2.0、libXray MIT）\n- 清理无用 mock 代码与冗余图片资源\n- 修复 VPN 扩展关闭生命周期、ArkUI 渲染响应性等问题\n\n---\n**安装包**：`entry-default-signed.hap`（versionName 1.1.0 / versionCode 1010000）\n"
+  },
+  {
+    "repo": "popsiclelmlm/Hey",
+    "tag": "v1.0.0",
+    "name": "Hey v1.0.0",
+    "date": "2026-06-02T17:52:00Z",
+    "url": "https://github.com/popsiclelmlm/Hey/releases/tag/v1.0.0",
+    "assets": "entry-default-signed.hap",
+    "body": "## Hey v1.0.0\n\n- 发布签名 HAP 包\n- 合入 dev0.2 的节点选择、连接切换、测速与运行时修复\n\nCommit: be52eb2"
+  },
+  {
+    "repo": "JackJiang2011/harmonychat",
+    "tag": "v1.1",
+    "name": "v1.1",
+    "date": "2024-12-27T09:41:36Z",
+    "url": "https://github.com/JackJiang2011/harmonychat/releases/tag/v1.1",
+    "assets": "",
+    "body": "这是第一个发布版本哟。"
+  },
+  {
+    "repo": "LZZLHY/amcl",
+    "tag": "v1.0.0-beta.1",
+    "name": "AMCL v1.0.0-beta.1",
+    "date": "2026-06-07T05:31:21Z",
+    "url": "https://github.com/LZZLHY/amcl/releases/tag/v1.0.0-beta.1",
+    "assets": "amcl-v1.0.0-beta.1-unsigned.hap",
+    "body": "## AMCL 1.0.0-beta.1\r\n\r\n从 alpha 进入 beta：启动链路更稳，新增完整性校验与检查更新。\r\n\r\n### 新功能\r\n- 启动前完整性校验 Sheet：JIT / 运行时 / 版本文件 / assets，通过后自动收起再启动\r\n- 文件完整性校验 + 自动补全修复；损坏 / 残留版本在版本管理里标红，可修复或删除\r\n- 自定义 JVM 参数：全局（设置页）+ 单版本（版本详情内联编辑），用户参数优先\r\n- 检查更新：手动 + 启动自动检查（24h 节流）+ 首页/设置红点提示\r\n- 统一版本识别，支持中文路径与版本重命名\r\n\r\n### 修复与优化\r\n- Forge：修复多版本及 MC 26.1 启动崩溃，新增损坏深度修复（保护存档 / 模组）\r\n- JDK：按版本纪元自动路由，不再全局套用同一 JDK；修复 Fabric 路由与推荐版本\r\n- Sodium / LWJGL 校验修复\r\n- 崩溃提示新增 JDK 不兼容判断，正常退出不再误弹\r\n- 下载提速：Forge 安装器 / 大文件高并发分段\r\n- 检查更新改走 GitHub 代理镜像，解决国内直连被阻断\r\n\r\n> HAP 未签名，需在已开启开发者模式的 HarmonyOS NEXT 设备上手动安装。\r\n"
+  },
+  {
+    "repo": "LZZLHY/amcl",
+    "tag": "v1.0.0-alpha.5",
+    "name": "AMCL v1.0.0-alpha.5",
+    "date": "2026-06-04T14:08:25Z",
+    "url": "https://github.com/LZZLHY/amcl/releases/tag/v1.0.0-alpha.5",
+    "assets": "amcl-v1.0.0-alpha.5-unsigned.hap",
+    "body": "> 本版修复 Fabric 1.21.x 启动崩溃，并新增游戏数据外置存储选项。\n\n## 修复\n\n- **Fabric 1.21.x 启动崩溃**\n  - 修复 vanilla 与 Fabric Loader 同时携带不同版本 ASM 库（如 9.6 / 9.9）导致 classpath 重复、启动闪退的问题。\n  - 合并 libraries 时按 Maven `groupId:artifactId` 去重并保留最高版本；已安装版本无需重装即可生效。\n\n## 新增\n\n- **游戏数据外置目录**（⚠️ 仅平板 / 2in1 可用，手机暂不支持）\n  - 支持将 `.minecraft` 存放到 `Download/com.amcl.launcher/`，卸载应用后游戏文件保留。\n  - 设置页可切换「沙箱 / 外部」存储位置，切换时按需申请权限并自动迁移已安装版本。\n  - 外部目录在系统文件管理器中显示为 AMCL 来源入口，便于手动管理游戏文件。\n  - 手机因系统对 `READ_WRITE_DOWNLOAD_DIRECTORY` 权限支持受限，无法将 JVM 游戏数据可靠写入公共 Download 目录，请继续使用默认沙箱存储。\n\n---\n\n📌 HAP 仍为未签名构建，真机安装方式与此前 release 相同。"
+  },
+  {
+    "repo": "LZZLHY/amcl",
+    "tag": "v1.0.0-alpha.4",
+    "name": "AMCL v1.0.0-alpha.4",
+    "date": "2026-05-31T13:12:07Z",
+    "url": "https://github.com/LZZLHY/amcl/releases/tag/v1.0.0-alpha.4",
+    "assets": "amcl-v1.0.0-alpha.4-unsigned.hap",
+    "body": "> 本次更新带来 **JDK 25 运行时**与 **Minecraft 26.2** 支持，并修复多项启动崩溃问题。\r\n\r\n##  新增\r\n\r\n- **JDK 25 运行时支持**\r\n  - 完成 JDK 25 在 HarmonyOS NEXT 上的适配，可运行依赖 Java 25 的新版本 Minecraft。\r\n  - 与既有 JDK 17 / 21 多版本运行时并存，按 MC 版本自动路由。\r\n\r\n- **Minecraft 26.2（Pre-Release）支持**\r\n  - 补齐 26.2 启动所需的全部 LWJGL 原生库（`freetype` / `shaderc` / `spvc` / `vma`）。\r\n  - 26.2 现可在鸿蒙设备上通过 OpenGL（MobileGlues）后端正常进入游戏。\r\n\r\n## ⚠️ 渲染说明：暂不支持 Vulkan\r\n\r\n- Minecraft 26.2 内置的官方 Vulkan 渲染后端，依赖当前华为 Maleoon GPU 驱动尚未提供的扩展（`VK_KHR_dynamic_rendering` / `VK_KHR_push_descriptor`），**暂时无法使用**。\r\n- 选择 Vulkan 时会**自动回退到 OpenGL** 渲染，不再崩溃；游戏内误选 Vulkan 也会在下次启动时自动纠正。\r\n- Vulkan 适配代码已就位，待 GPU 驱动升级支持后即可启用。\r\n\r\n---\r\n\r\n📌 当前推荐：使用默认的 **OpenGL（MobileGlues）** 渲染后端获得最佳兼容性。\r\n"
+  },
+  {
+    "repo": "LZZLHY/amcl",
+    "tag": "v1.0.0-alpha.3",
+    "name": "AMCL v1.0.0-alpha.3",
+    "date": "2026-05-30T09:37:06Z",
+    "url": "https://github.com/LZZLHY/amcl/releases/tag/v1.0.0-alpha.3",
+    "assets": "amcl-v1.0.0-alpha.3-unsigned.hap",
+    "body": "本次主要优化虚拟按键与输入体验：\r\n\r\n- 虚拟按键全面重构：统一为大小一致的方形按键、框内自动显示绑定键名，新增「添加按键」与全键盘改键、可拖动可滚动的设置面板。\r\n- 修复聊天框输入：可正常呼出输入法并实时同步到游戏聊天框；存档搜索、创造物品栏、JEI 等游戏内文本框也可输入。\r\n- 新增多项按键玩法：支持 F3+F4 切换游戏模式等多键组合、按住按键拖动瞄准（蓄力弓箭/举盾时拖动视角）、按键显示场景（游戏/菜单）切换。\r\n- 内置手机 / 平板两套精简默认布局，并新增全局透明度调节。\r\n"
+  },
+  {
+    "repo": "LZZLHY/amcl",
+    "tag": "v1.0.0-alpha.2",
+    "name": "AMCL v1.0.0-alpha.2",
+    "date": "2026-05-27T12:00:45Z",
+    "url": "https://github.com/LZZLHY/amcl/releases/tag/v1.0.0-alpha.2",
+    "assets": "amcl-v1.0.0-alpha.2-unsigned.hap",
+    "body": "修复多任务下载和声音修复\n"
+  },
+  {
+    "repo": "LZZLHY/amcl",
+    "tag": "v1.0.0-alpha.1",
+    "name": "AMCL v1.0.0-alpha.1 — First Public Preview",
+    "date": "2026-05-25T14:01:04Z",
+    "url": "https://github.com/LZZLHY/amcl/releases/tag/v1.0.0-alpha.1",
+    "assets": "amcl-v1.0.0-alpha.1-unsigned.hap",
+    "body": "# AMCL v1.0.0-alpha.1 — First Public Preview / 首个公开预览版\n\n> ⚠️ **Pre-release · unsigned HAP** · evaluation / 评估用途。Not for general end-user installation.\n\n## English\n\nThe first public preview build of **AMCL — Axe Minecraft Launcher for HarmonyOS NEXT**.\n\n### What works in this build\n\n- Minecraft Java Edition **1.18 – 1.21.x** launches and renders on HarmonyOS NEXT (verified on Mate 70 / Maleoon 910 with MC 1.20.4).\n- Mod loaders: Vanilla, Fabric, Forge.\n- Embedded patched OpenJDK 17 (stable) and OpenJDK 21 (experimental) cross-compiled for HarmonyOS NEXT (musl, aarch64).\n- Touch input with on-screen virtual keys, custom layout editor, audio (OpenAL Soft + OHAudio).\n- Multi-mirror, multi-thread, resumable downloader for vanilla / Fabric / Forge / Modrinth / CurseForge.\n- Offline accounts (for development); Microsoft genuine login is in progress (M2).\n\n### Known limitations\n\nSee the [Known Issues](https://github.com/LZZLHY/amcl#5-known-issues) section in README.\n\nThe most important ones:\n\n1. **The HAP is unsigned.** Real-device installation requires self-signing through the Huawei Developer programme.\n2. **HarmonyOS NEXT API 20 only** (SDK 6.0.0+).\n3. **`ALLOW_WRITABLE_CODE_MEMORY` ACL is required** for JIT to work.\n4. **MC version coverage is 1.18 – 1.21.x.** Pre-1.18 needs Java 8/16, and 26.1+ needs Java 25 — both not yet adapted.\n5. **NeoForge / Quilt / OptiFine are not supported yet.**\n\n### Asset\n\n| File | Size | Notes |\n|---|---|---|\n| `amcl-v1.0.0-alpha.1-unsigned.hap` | ≈ 39 MB | DevEco default unsigned build, HarmonyOS NEXT API 20+ |\n\n---\n\n## 中文\n\n**AMCL — 鸿蒙 NEXT 平台 Axe Minecraft 启动器**的首个公开预览版。\n\n### 当前可用功能\n\n- Minecraft Java 版 **1.18 – 1.21.x** 已可在 HarmonyOS NEXT 上启动并渲染（已在 Mate 70 / Maleoon 910 上验证 MC 1.20.4）。\n- 模组加载器：原版、Fabric、Forge。\n- 内嵌为 HarmonyOS NEXT (musl, aarch64) 交叉编译的 OpenJDK 17（稳定）和 OpenJDK 21（实验性）。\n- 触摸输入 + 虚拟按键 + 自定义布局编辑器；音频走 OpenAL Soft + OHAudio。\n- 多镜像、多线程、断点续传下载器，支持原版 / Fabric / Forge / Modrinth / CurseForge。\n- 离线账户（用于开发）；微软正版登录在 M2 里程碑中进行中。\n\n### 已知限制\n\n详见 README 的 [已知问题](https://github.com/LZZLHY/amcl/blob/main/README.zh-CN.md#5-%E5%B7%B2%E7%9F%A5%E9%97%AE%E9%A2%98) 章节。\n\n最关键的几条：\n\n1. **HAP 未签名**。真机安装需通过华为开发者计划自签名。\n2. **仅支持 HarmonyOS NEXT API 20**（SDK 6.0.0+）。\n3. **必须开启 `ALLOW_WRITABLE_CODE_MEMORY` ACL** 才能启用 JIT。\n4. **MC 版本覆盖为 1.18 – 1.21.x。** 1.18 以前需要 Java 8/16，26.1+ 需要 Java 25 —— 两端目前都暂未适配。\n5. **NeoForge / Quilt / OptiFine 暂不支持。**\n\n### 资产\n\n| 文件 | 大小 | 备注 |\n|---|---|---|\n| `amcl-v1.0.0-alpha.1-unsigned.hap` | ≈ 39 MB | DevEco 默认未签名构建，要求 HarmonyOS NEXT API 20+ |\n"
+  },
+  {
+    "repo": "Z-P-J/AnimeZ",
+    "tag": "v1.0.1",
+    "name": "v1.0.1",
+    "date": "2023-11-18T15:56:33Z",
+    "url": "https://github.com/Z-P-J/AnimeZ/releases/tag/v1.0.1",
+    "assets": "AnimeZ_v1.0.1.hap",
+    "body": "- 更新版本号为v1.0.1\r\n- 工程适配ohpm\r\n- 使用htmlsoup替代sanitize-html\r\n- 修复首页轮播图点击无法跳转详情页的问题\r\n- 日志输出、转场动画配置等代码优化\r\n- 软件体积优化，安装包大小缩小至10.5MB"
+  },
+  {
+    "repo": "Z-P-J/AnimeZ",
+    "tag": "v1.0.0",
+    "name": "v1.0.0",
+    "date": "2023-08-20T12:50:53Z",
+    "url": "https://github.com/Z-P-J/AnimeZ/releases/tag/v1.0.0",
+    "assets": "AnimeZ_v1.0.0.hap",
+    "body": "- AnimeZ v1.0.0版本首次发布\r\n- 番剧列表、番剧搜索、番剧观看、番剧下载\r\n- 视频下载列表、视频收藏、历史记录、搜索记录\r\n- 支持AVPlayer、Video控件和IjkPlayer三种播放器（其中Video和IjkPlayer目前都不够完善，推荐使用AVPlayer）\r\n- 支持M3u8视频离线缓存，支持离线观看M3u8视频\r\n- 支持切换暗色模式"
+  }
+]

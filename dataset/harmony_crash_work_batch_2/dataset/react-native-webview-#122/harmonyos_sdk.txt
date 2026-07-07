@@ -1,0 +1,14 @@
+Device:
+HarmonyOS emulator 6.0.0.48(SP1DEVC00E47R4P11)
+API: 20
+ABI: x86_64
+HDC target used during validation: 127.0.0.1:5555
+
+Build SDK:
+Command-line SDK root: D:\Huawei\command-line-tools\sdk
+SDK package: HarmonyOS 5.0.5 / API 17 / version 5.0.5.165
+OHOS ETS component: API 17 / version 5.0.5.165
+OHOS toolchains component: API 17 / version 5.0.5.165
+
+Build note:
+This sample is an ArkTS WebView harness. It was built with targetSdkVersion, compatibleSdkVersion, and compileSdkVersion set to 5.0.5(17), then validated on the local API20 x86_64 emulator.

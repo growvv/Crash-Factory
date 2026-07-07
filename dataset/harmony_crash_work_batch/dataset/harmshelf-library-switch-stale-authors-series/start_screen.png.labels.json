@@ -1,0 +1,1030 @@
+{
+  "schema": "harmony-screen-labels/v1",
+  "source": {
+    "type": "uitest-dumpLayout",
+    "driver": "default"
+  },
+  "calibration": {
+    "driver": "default",
+    "displaySize": null,
+    "imageSize": {
+      "width": 1316,
+      "height": 2832
+    },
+    "scale": null,
+    "rotation": null,
+    "reason": null
+  },
+  "labels": {
+    "1": {
+      "x": 658,
+      "y": 1485
+    },
+    "2": {
+      "x": 1215,
+      "y": 228
+    },
+    "3": {
+      "x": 520,
+      "y": 225
+    },
+    "4": {
+      "x": 1065,
+      "y": 225
+    },
+    "5": {
+      "x": 132,
+      "y": 403
+    },
+    "6": {
+      "x": 132,
+      "y": 402
+    },
+    "7": {
+      "x": 395,
+      "y": 403
+    },
+    "8": {
+      "x": 395,
+      "y": 402
+    },
+    "9": {
+      "x": 658,
+      "y": 403
+    },
+    "10": {
+      "x": 658,
+      "y": 402
+    },
+    "11": {
+      "x": 921,
+      "y": 403
+    },
+    "12": {
+      "x": 921,
+      "y": 402
+    },
+    "13": {
+      "x": 1184,
+      "y": 403
+    },
+    "14": {
+      "x": 1184,
+      "y": 402
+    },
+    "15": {
+      "x": 658,
+      "y": 1652
+    },
+    "16": {
+      "x": 658,
+      "y": 717
+    },
+    "17": {
+      "x": 210,
+      "y": 752
+    },
+    "18": {
+      "x": 560,
+      "y": 752
+    },
+    "19": {
+      "x": 910,
+      "y": 752
+    },
+    "20": {
+      "x": 1218,
+      "y": 752
+    },
+    "21": {
+      "x": 658,
+      "y": 1225
+    },
+    "22": {
+      "x": 210,
+      "y": 1260
+    },
+    "23": {
+      "x": 560,
+      "y": 1260
+    },
+    "24": {
+      "x": 910,
+      "y": 1260
+    },
+    "25": {
+      "x": 1218,
+      "y": 1260
+    },
+    "26": {
+      "x": 132,
+      "y": 402
+    },
+    "27": {
+      "x": 210,
+      "y": 884
+    },
+    "28": {
+      "x": 560,
+      "y": 884
+    },
+    "29": {
+      "x": 910,
+      "y": 884
+    },
+    "30": {
+      "x": 1218,
+      "y": 884
+    },
+    "31": {
+      "x": 245,
+      "y": 937
+    },
+    "32": {
+      "x": 210,
+      "y": 1392
+    },
+    "33": {
+      "x": 560,
+      "y": 1392
+    },
+    "34": {
+      "x": 910,
+      "y": 1392
+    },
+    "35": {
+      "x": 1218,
+      "y": 1392
+    },
+    "36": {
+      "x": 245,
+      "y": 1445
+    }
+  },
+  "annotations": [
+    {
+      "label": "1",
+      "x": 658,
+      "y": 1485,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 0,
+        "top": 137,
+        "right": 1316,
+        "bottom": 2832
+      },
+      "type": "Navigation",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "53",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "2",
+      "x": 1215,
+      "y": 228,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 1127,
+        "top": 140,
+        "right": 1302,
+        "bottom": 315
+      },
+      "type": "Button",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "108",
+      "clickable": true,
+      "longClickable": true,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "3",
+      "x": 520,
+      "y": 225,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 227,
+        "top": 169,
+        "right": 813,
+        "bottom": 281
+      },
+      "type": "Text",
+      "text": "Codex Large Library",
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "232",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "4",
+      "x": 1065,
+      "y": 225,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 813,
+        "top": 169,
+        "right": 1316,
+        "bottom": 281
+      },
+      "type": "TextInput",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "234",
+      "clickable": true,
+      "longClickable": true,
+      "checkable": false,
+      "scrollable": true,
+      "enabled": true
+    },
+    {
+      "label": "5",
+      "x": 132,
+      "y": 403,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 0,
+        "top": 332,
+        "right": 264,
+        "bottom": 473
+      },
+      "type": "Column",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "113",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "6",
+      "x": 132,
+      "y": 402,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 0,
+        "top": 332,
+        "right": 263,
+        "bottom": 472
+      },
+      "type": "Column",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "115",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "7",
+      "x": 395,
+      "y": 403,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 263,
+        "top": 332,
+        "right": 527,
+        "bottom": 473
+      },
+      "type": "Column",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "117",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "8",
+      "x": 395,
+      "y": 402,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 263,
+        "top": 332,
+        "right": 526,
+        "bottom": 472
+      },
+      "type": "Column",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "119",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "9",
+      "x": 658,
+      "y": 403,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 526,
+        "top": 332,
+        "right": 790,
+        "bottom": 473
+      },
+      "type": "Column",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "121",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "10",
+      "x": 658,
+      "y": 402,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 526,
+        "top": 332,
+        "right": 789,
+        "bottom": 472
+      },
+      "type": "Column",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "123",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "11",
+      "x": 921,
+      "y": 403,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 789,
+        "top": 332,
+        "right": 1053,
+        "bottom": 473
+      },
+      "type": "Column",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "125",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "12",
+      "x": 921,
+      "y": 402,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 789,
+        "top": 332,
+        "right": 1052,
+        "bottom": 472
+      },
+      "type": "Column",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "127",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "13",
+      "x": 1184,
+      "y": 403,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 1052,
+        "top": 332,
+        "right": 1316,
+        "bottom": 473
+      },
+      "type": "Column",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "129",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "14",
+      "x": 1184,
+      "y": 402,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 1052,
+        "top": 332,
+        "right": 1315,
+        "bottom": 472
+      },
+      "type": "Column",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "131",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "15",
+      "x": 658,
+      "y": 1652,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 0,
+        "top": 472,
+        "right": 1316,
+        "bottom": 2832
+      },
+      "type": "Swiper",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "72",
+      "clickable": false,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": true,
+      "enabled": true
+    },
+    {
+      "label": "16",
+      "x": 658,
+      "y": 717,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 0,
+        "top": 542,
+        "right": 1316,
+        "bottom": 892
+      },
+      "type": "List",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "206",
+      "clickable": false,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": true,
+      "enabled": true
+    },
+    {
+      "label": "17",
+      "x": 210,
+      "y": 752,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 70,
+        "top": 612,
+        "right": 350,
+        "bottom": 892
+      },
+      "type": "Image",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "253",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "18",
+      "x": 560,
+      "y": 752,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 420,
+        "top": 612,
+        "right": 700,
+        "bottom": 892
+      },
+      "type": "Image",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "256",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "19",
+      "x": 910,
+      "y": 752,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 770,
+        "top": 612,
+        "right": 1050,
+        "bottom": 892
+      },
+      "type": "Image",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "259",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "20",
+      "x": 1218,
+      "y": 752,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 1120,
+        "top": 612,
+        "right": 1316,
+        "bottom": 892
+      },
+      "type": "Image",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "262",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "21",
+      "x": 658,
+      "y": 1225,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 0,
+        "top": 1050,
+        "right": 1316,
+        "bottom": 1400
+      },
+      "type": "List",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "211",
+      "clickable": false,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": true,
+      "enabled": true
+    },
+    {
+      "label": "22",
+      "x": 210,
+      "y": 1260,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 70,
+        "top": 1120,
+        "right": 350,
+        "bottom": 1400
+      },
+      "type": "Image",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "284",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "23",
+      "x": 560,
+      "y": 1260,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 420,
+        "top": 1120,
+        "right": 700,
+        "bottom": 1400
+      },
+      "type": "Image",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "287",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "24",
+      "x": 910,
+      "y": 1260,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 770,
+        "top": 1120,
+        "right": 1050,
+        "bottom": 1400
+      },
+      "type": "Image",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "290",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "25",
+      "x": 1218,
+      "y": 1260,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 1120,
+        "top": 1120,
+        "right": 1316,
+        "bottom": 1400
+      },
+      "type": "Image",
+      "text": null,
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "293",
+      "clickable": true,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "26",
+      "x": 132,
+      "y": 402,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 0,
+        "top": 332,
+        "right": 263,
+        "bottom": 472
+      },
+      "type": "Text",
+      "text": "首页",
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "116",
+      "clickable": false,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "27",
+      "x": 210,
+      "y": 884,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 70,
+        "top": 875,
+        "right": 350,
+        "bottom": 892
+      },
+      "type": "Progress",
+      "text": "10.000000",
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "254",
+      "clickable": false,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "28",
+      "x": 560,
+      "y": 884,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 420,
+        "top": 875,
+        "right": 700,
+        "bottom": 892
+      },
+      "type": "Progress",
+      "text": "10.000000",
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "257",
+      "clickable": false,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "29",
+      "x": 910,
+      "y": 884,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 770,
+        "top": 875,
+        "right": 1050,
+        "bottom": 892
+      },
+      "type": "Progress",
+      "text": "10.000000",
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "260",
+      "clickable": false,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "30",
+      "x": 1218,
+      "y": 884,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 1120,
+        "top": 875,
+        "right": 1316,
+        "bottom": 892
+      },
+      "type": "Progress",
+      "text": "10.000000",
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "263",
+      "clickable": false,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "31",
+      "x": 245,
+      "y": 937,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 70,
+        "top": 896,
+        "right": 420,
+        "bottom": 977
+      },
+      "type": "Text",
+      "text": "继续收听",
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "209",
+      "clickable": false,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "32",
+      "x": 210,
+      "y": 1392,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 70,
+        "top": 1383,
+        "right": 350,
+        "bottom": 1400
+      },
+      "type": "Progress",
+      "text": "10.000000",
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "285",
+      "clickable": false,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "33",
+      "x": 560,
+      "y": 1392,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 420,
+        "top": 1383,
+        "right": 700,
+        "bottom": 1400
+      },
+      "type": "Progress",
+      "text": "10.000000",
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "288",
+      "clickable": false,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "34",
+      "x": 910,
+      "y": 1392,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 770,
+        "top": 1383,
+        "right": 1050,
+        "bottom": 1400
+      },
+      "type": "Progress",
+      "text": "10.000000",
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "291",
+      "clickable": false,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "35",
+      "x": 1218,
+      "y": 1392,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 1120,
+        "top": 1383,
+        "right": 1316,
+        "bottom": 1400
+      },
+      "type": "Progress",
+      "text": "10.000000",
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "294",
+      "clickable": false,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    },
+    {
+      "label": "36",
+      "x": 245,
+      "y": 1445,
+      "imageX": null,
+      "imageY": null,
+      "bounds": {
+        "left": 70,
+        "top": 1404,
+        "right": 420,
+        "bottom": 1485
+      },
+      "type": "Text",
+      "text": "再次收听",
+      "description": null,
+      "id": null,
+      "key": null,
+      "accessibilityId": "214",
+      "clickable": false,
+      "longClickable": false,
+      "checkable": false,
+      "scrollable": false,
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "shortcuts": [
+    {
+      "shortcutId": "shorthand",
+      "label": "$string:shorthand_label",
+      "icon": "$media:shorthand",
+      "wants": [
+        {
+          "bundleName": "org.b3log.siyuan.ho",
+          "moduleName": "entry",
+          "abilityName": "ShorthandAbility"
+        }
+      ]
+    }
+  ]
+}

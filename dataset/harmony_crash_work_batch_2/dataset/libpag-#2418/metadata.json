@@ -1,0 +1,39 @@
+{
+  "dataset": "themis-extension-harmony-crash-2026-06",
+  "app": "libpag PAGViewer",
+  "repository": "https://github.com/Tencent/libpag",
+  "package": "org.libpag.pagviewer",
+  "ability": "EntryAbility",
+  "issue": "#2418",
+  "issue_url": "https://github.com/Tencent/libpag/issues/2418",
+  "fix_evidence": "Issue #2418 reports a HarmonyOS NEXT PAGViewer crash in napi_call_threadsafe_function / JPAGView::onAnimationUpdate. Maintainers reproduced it and directed users to upgrade to 4.4.2. The fixed local build uses the later v4.4.8 tag; its ohos/libpag package metadata is version 4.4.2.",
+  "buggy_hap": "buggy.hap",
+  "fixed_hap": "fixed.hap",
+  "buggy_version": "v4.4.1",
+  "fixed_version": "v4.4.8",
+  "buggy_commit": "52a2cdf365716c964059e1e0ffc4ffd7beb4ca47",
+  "fixed_commit": "0af03048b5d49283114e81f0cb667b7b64db35c1",
+  "harmonyos": "HarmonyOS 6.0.0.48 / API 20 emulator",
+  "build_sdk": "HarmonyOS 5.0.5 / API 17 command-line SDK, OHOS native x86_64",
+  "compatible_api": 12,
+  "target_api": 17,
+  "device_abi": "x86_64",
+  "script_framework": "hdc shell aa + hdc shell uitest",
+  "trigger": "Install the PAGViewer demo, start EntryAbility, wait for PAGView surface creation/animation update, then exercise Back/relaunch/Home lifecycle.",
+  "validation": "Buggy v4.4.1 x86_64 HAP creates a cppcrash for org.libpag.pagviewer on the first trigger cycle. Fixed v4.4.8 x86_64 HAP completed 25 identical trigger cycles with no new matching faultlogger entry.",
+  "crash_stack": "crash_stack.txt",
+  "script": "script.py",
+  "check": "check.py",
+  "fixed_check": "check_fixed.py",
+  "signatures": [
+    "Module name:org.libpag.pagviewer",
+    "Reason:Signal:SIGABRT",
+    "napi_call_threadsafe_function",
+    "/data/storage/el1/bundle/libs/x86_64/libpag.so"
+  ],
+  "local_build_notes": [
+    "Both builds were patched only for local OHOS package import compatibility: entry depends on @tencent/libpag instead of libpag, with matching Index.ets import.",
+    "Both builds use abiFilters [\"x86_64\"] in ohos/libpag/build-profile.json5 so the HAP can install on the local HarmonyOS x86_64 emulator.",
+    "hvigor must be run with DEVECO_SDK_HOME=D:\\\\Huawei\\\\command-line-tools\\\\sdk in this shell; DEVECO_SDK_HOME=D:\\\\Huawei\\\\DevEco Studio makes hvigor fail SDK component resolution."
+  ]
+}

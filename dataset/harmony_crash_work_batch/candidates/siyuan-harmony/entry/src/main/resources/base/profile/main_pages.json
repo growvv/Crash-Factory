@@ -1,0 +1,8 @@
+{
+  "src": [
+    "pages/Agreement",
+    "pages/Main",
+    "pages/Print",
+    "pages/Shorthand"
+  ]
+}

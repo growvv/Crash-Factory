@@ -1,0 +1,20 @@
+Validation device:
+HarmonyOS 6.0.0.48(SP1DEVC00E47R4P11)
+API version: 20
+ABI: x86_64
+Emulator: CodexBatch2API20
+Serial: 127.0.0.1:5555
+
+Build environment:
+DevEco Studio SDK: D:\Huawei\DevEco Studio\sdk\default
+DevEco Studio hvigor wrapper: D:\Huawei\DevEco Studio\tools\hvigor\bin\hvigorw.bat
+Command-line SDK also installed: D:\Huawei\command-line-tools\sdk\default
+Project compileSdkVersion observed after install: 5.0.5.165
+Project target API: 17
+Project compatible API: 13
+
+Build command:
+hvigorw.bat assembleHap --mode module -p product=default -p module=entry@default --no-daemon --stacktrace
+
+Signing note:
+Both upstream worktrees reached PackageHap and emitted entry-default-unsigned.hap. SignHap failed because the author signing materials referenced in build-profile.json5 were unavailable locally.

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+android-crash-factory/android_tasks/
+android-crash-factory/logs/
+android-crash-factory/**/.logs/
+dataset/harmony_crash_work_batch/logs/
+*.env
+.venv/
+venv/
