@@ -1,2 +1,0 @@
-jscrash-com.example.myapplication-20020076-20260609001857622.log
-jscrash-com.example.myapplication-20020076-20260609001139230.log

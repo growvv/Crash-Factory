@@ -1,2 +1,0 @@
-[Info]App install path:F:\h\webview122f\entry\build\default\outputs\default\entry-default-unsigned.hap msg:install bundle successfully. 
-AppMod finish

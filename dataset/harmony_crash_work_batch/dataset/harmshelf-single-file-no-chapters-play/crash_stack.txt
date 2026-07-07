@@ -1,1 +1,0 @@
-Pending strict validation. This file will be replaced with the target jscrash faultlogger after buggy 3/3 validation succeeds.
